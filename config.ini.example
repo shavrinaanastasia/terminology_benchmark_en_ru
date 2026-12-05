@@ -18,4 +18,4 @@ output_file = file_with_results.json
 model_name = all-mpnet-base-v2
 chunk_size = 250
 overlap = 40
-top_n = 15
+top_n = 30

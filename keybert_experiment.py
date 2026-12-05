@@ -17,6 +17,7 @@ from sklearn.feature_extraction.text import CountVectorizer, ENGLISH_STOP_WORDS
 
 
 MODEL = "sentence-transformers/all-mpnet-base-v2"
+DEFAULT_TOP = 30
 MAX_TERM_WORDS = 4
 WORD = re.compile(r"[^\W_]+(?:[-/][^\W_]+)*")
 BOUNDARIES = re.compile(
@@ -265,7 +266,7 @@ def rank(scores, contexts, fresh_df, old_df, fresh_size, old_size, top, contrast
     return sorted(results, key=lambda row: (-row["score"], row["term"]))[:top]
 
 
-def compare(fresh, reference, model_name=MODEL, categories=None, limit=None, top=10,
+def compare(fresh, reference, model_name=MODEL, categories=None, limit=None, top=DEFAULT_TOP,
             chunk_size=250, overlap=40, candidate_limit=40, diversity=0.4):
     """Return matched-domain corpus counts and per-article rankings."""
     from keybert import KeyBERT
@@ -353,14 +354,15 @@ def main():
     parser.add_argument("--model", default=MODEL)
     parser.add_argument("--category", action="append")
     parser.add_argument("--limit", type=int, help="Articles to score per category; all still count for DF")
-    parser.add_argument("--top", type=int, default=10)
+    parser.add_argument("--top", type=int, default=DEFAULT_TOP,
+                        help="Candidates to return per article and method (default: %(default)s)")
     args = parser.parse_args()
     comparisons = compare(
         load_corpus(args.fresh), load_corpus(args.reference), model_name=args.model,
         categories=args.category, limit=args.limit, top=args.top,
     )
     payload = {"model": args.model, "fresh": args.fresh.name,
-               "reference": args.reference.name, "categories": comparisons}
+               "reference": args.reference.name, "top_n": args.top, "categories": comparisons}
     args.output.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {sum(len(group['articles']) for group in comparisons.values())} articles to {args.output}")
 
