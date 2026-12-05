@@ -1,0 +1,735 @@
+{
+  "input_commit": "f1aa2bc93998ad1d17a623085bb040e1e804d428",
+  "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+  "embedding_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "reviewed_articles": 3,
+  "top_n": 10,
+  "summary": {
+    "keybert_legacy": {
+      "reviewed": 30,
+      "accepted": 13,
+      "missing_source_occurrence": 2,
+      "absent_in_reference_among_source_matches": 26
+    },
+    "keybert_contrastive": {
+      "reviewed": 30,
+      "accepted": 15,
+      "missing_source_occurrence": 0,
+      "absent_in_reference_among_source_matches": 30
+    },
+    "tfidf_contrastive": {
+      "reviewed": 30,
+      "accepted": 7,
+      "missing_source_occurrence": 0,
+      "absent_in_reference_among_source_matches": 21
+    }
+  },
+  "articles_with_identical_keybert_top_before_and_after_contrast": 3,
+  "category": "Artificial Intelligence (cs.AI)",
+  "fresh": "ph_maths_it.json",
+  "reference": "contrast_ph_maths_it_2025.json",
+  "fresh_articles": 10,
+  "reference_articles": 10,
+  "review_method": "Один проход по топ-10 каждого метода на трёх статьях. Отбирались профильные понятия, методы и явно определённые в статье показатели. Названия конкретных моделей и ресурсов, обрывки, простые расширения уже отобранного термина и слишком общие слова отдельно не засчитывались. Новизна по литературе не оценивалась.",
+  "articles": [
+    {
+      "id": "Artificial Intelligence (cs.AI):1",
+      "keybert_top_before_contrast": [
+        "semi-supervised landslide segmentation method",
+        "semi-supervised landslide segmentation",
+        "annotated landslide dataset",
+        "landslide segmentation",
+        "pretrained landslide vision model",
+        "landslide mapping dataset",
+        "landslide segmentation methods",
+        "task-specific landslide segmentation methods",
+        "task-specific landslide segmentation",
+        "landslide detection"
+      ],
+      "methods": {
+        "keybert_legacy": [
+          {
+            "term": "landslide segmentation",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "landslide detection",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "landslidevl dataset",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslide datasets",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslidevl",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslide images",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslidefm",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslide perception",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "intelligent landslide",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslide vision",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          }
+        ],
+        "keybert_contrastive": [
+          {
+            "term": "semi-supervised landslide segmentation method",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "semi-supervised landslide segmentation",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "annotated landslide dataset",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslide segmentation",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "pretrained landslide vision model",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslide mapping dataset",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslide segmentation methods",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "task-specific landslide segmentation methods",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "task-specific landslide segmentation",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslide detection",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          }
+        ],
+        "tfidf_contrastive": [
+          {
+            "term": "landslide",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "landslidefm",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "sagt",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslidevl",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "landslide analysis",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "teacher",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "model",
+            "fresh_docs": 10,
+            "reference_docs": 9,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "segmentation",
+            "fresh_docs": 1,
+            "reference_docs": 1,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "teacher model",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "intelligent landslide",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "Artificial Intelligence (cs.AI):2",
+      "keybert_top_before_contrast": [
+        "persona-conditioned subscale scores",
+        "human psychometric structure",
+        "human trait structure",
+        "cross-scale responses",
+        "psychometric structure",
+        "human personality structure",
+        "llm psychometric behavior",
+        "structured trait representations",
+        "predicted subscale scores",
+        "personality-relevant representations"
+      ],
+      "methods": {
+        "keybert_legacy": [
+          {
+            "term": "psychometric structure",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "behavioral slopes",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "behavioral research",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "psychometric inference",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "psychometric behavior",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "human correlations",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "tractable psychology",
+            "fresh_docs": 0,
+            "reference_docs": 0,
+            "found_in_source": false,
+            "accepted": false
+          },
+          {
+            "term": "psychological questionnaires",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "affect personality",
+            "fresh_docs": 0,
+            "reference_docs": 0,
+            "found_in_source": false,
+            "accepted": false
+          },
+          {
+            "term": "behavioral amplification",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          }
+        ],
+        "keybert_contrastive": [
+          {
+            "term": "persona-conditioned subscale scores",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "human psychometric structure",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "human trait structure",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "cross-scale responses",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "psychometric structure",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "human personality structure",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "llm psychometric behavior",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "structured trait representations",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "predicted subscale scores",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "personality-relevant representations",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          }
+        ],
+        "tfidf_contrastive": [
+          {
+            "term": "slopes",
+            "fresh_docs": 2,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "subscale",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "amplification",
+            "fresh_docs": 3,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "qwen",
+            "fresh_docs": 2,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "geometry",
+            "fresh_docs": 3,
+            "reference_docs": 1,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "models",
+            "fresh_docs": 10,
+            "reference_docs": 9,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "behavioral slopes",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "mantel",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "llama",
+            "fresh_docs": 2,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "instruct",
+            "fresh_docs": 3,
+            "reference_docs": 4,
+            "found_in_source": true,
+            "accepted": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "Artificial Intelligence (cs.AI):3",
+      "keybert_top_before_contrast": [
+        "epistemic intelligence",
+        "superintelligent ai",
+        "future superintelligence",
+        "superintelligence",
+        "ultraintelligent machine",
+        "intelligence-as-knowledge",
+        "intelligence explosion hypothesis",
+        "intelligence-as-process",
+        "limiting intelligence",
+        "superintelligent agent"
+      ],
+      "methods": {
+        "keybert_legacy": [
+          {
+            "term": "epistemic intelligence",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "superintelligence",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "future superintelligence",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "superintelligent agent",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "ultraintelligent machine",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "intelligence",
+            "fresh_docs": 2,
+            "reference_docs": 5,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "rapid intelligence",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "agentic systems",
+            "fresh_docs": 1,
+            "reference_docs": 1,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "catastrophic competence",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "decompose competence",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          }
+        ],
+        "keybert_contrastive": [
+          {
+            "term": "epistemic intelligence",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "superintelligent ai",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "future superintelligence",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "superintelligence",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "ultraintelligent machine",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "intelligence-as-knowledge",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "intelligence explosion hypothesis",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "intelligence-as-process",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "limiting intelligence",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "superintelligent agent",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          }
+        ],
+        "tfidf_contrastive": [
+          {
+            "term": "superintelligent",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "intelligence",
+            "fresh_docs": 2,
+            "reference_docs": 5,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "knowledge",
+            "fresh_docs": 5,
+            "reference_docs": 5,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "control",
+            "fresh_docs": 5,
+            "reference_docs": 7,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "chokepoints",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "lever",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "fast-takeoff",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          },
+          {
+            "term": "takeoff",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "competence",
+            "fresh_docs": 6,
+            "reference_docs": 2,
+            "found_in_source": true,
+            "accepted": false
+          },
+          {
+            "term": "superintelligent agent",
+            "fresh_docs": 1,
+            "reference_docs": 0,
+            "found_in_source": true,
+            "accepted": true
+          }
+        ]
+      }
+    }
+  ]
+}
