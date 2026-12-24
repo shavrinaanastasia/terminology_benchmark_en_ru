@@ -1,0 +1,931 @@
+﻿category,docs_new,tfidf,keybert,score,term,docs_old
+Artificial Intelligence (cs.AI),1,0.11311501992914547,0.6675,0.9941443282858169,intelligent landslide,0
+Artificial Intelligence (cs.AI),1,0.14327902524358427,0.637,0.9936891984205193,landslide analysis,0
+Artificial Intelligence (cs.AI),1,0.8144281434898474,0.5871,0.9911504424778761,landslide,2
+Artificial Intelligence (cs.AI),1,0.10557401860053578,0.6302,0.9904570723200006,intelligent landslide analysis,0
+Artificial Intelligence (cs.AI),1,0.12361798632289374,0.6056,0.9904490381034199,superintelligent agents,0
+Artificial Intelligence (cs.AI),1,0.06742799253976021,0.6759,0.9861755175482538,epistemic intelligence,0
+Artificial Intelligence (cs.AI),1,0.06653224751063014,0.6448,0.984204308979662,physics-guided architecture editing,0
+Artificial Intelligence (cs.AI),1,0.06032801062887758,0.6652,0.9841564759137896,landslide datasets,0
+Artificial Intelligence (cs.AI),1,0.06786901195748728,0.6353,0.9837683635297281,landslide detection,0
+Artificial Intelligence (cs.AI),1,0.08218751822836202,0.5916,0.9834561531382102,depth colorization,0
+Artificial Intelligence (cs.AI),1,0.17980798010602725,0.5417,0.9809639333094673,superintelligent,0
+Artificial Intelligence (cs.AI),1,0.06525754926900411,0.5904,0.9785855456462562,trustworthiness dimensions,0
+Artificial Intelligence (cs.AI),1,0.09624215987020592,0.5479,0.9779630940829902,llm fingerprinting,0
+Artificial Intelligence (cs.AI),1,0.05561056044821269,0.6,0.9772149160065701,cross-persona paradigm,0
+Artificial Intelligence (cs.AI),1,0.07218161990265443,0.567,0.9766846428539473,fingerprinting performance,0
+Artificial Intelligence (cs.AI),1,0.07983869701275616,0.5585,0.9763603129545537,iterative weight refinement,0
+Artificial Intelligence (cs.AI),1,0.18073432145669124,0.5259,0.9761596503741314,behavioral slopes,0
+Artificial Intelligence (cs.AI),1,0.18098403188663273,0.523,0.9755033181497565,landslidefm,0
+Artificial Intelligence (cs.AI),1,0.05561056044821269,0.5898,0.9753992059692375,persona scale,0
+Artificial Intelligence (cs.AI),1,0.06951320056026587,0.562,0.9750683776826436,psychometric structure,0
+Artificial Intelligence (cs.AI),1,0.07983869701275616,0.5541,0.9749616930146291,physics-guided architecture,0
+Artificial Intelligence (cs.AI),1,0.04495199502650681,0.6176,0.9745978902025169,intelligence-driven speedup,0
+Artificial Intelligence (cs.AI),1,0.06951320056026587,0.5587,0.9742968432895456,activation-probe slopes,0
+Artificial Intelligence (cs.AI),1,0.05618999378313352,0.558,0.9711442299787671,intelligence explosion,0
+Artificial Intelligence (cs.AI),1,0.05618999378313352,0.557,0.9709905802637622,accessible knowledge,1
+Artificial Intelligence (cs.AI),1,0.12512376100847855,0.5159,0.9706949797553595,cross-persona,0
+Artificial Intelligence (cs.AI),1,0.09136056897660574,0.5268,0.9706846165670981,context integrity,0
+Artificial Intelligence (cs.AI),1,0.03770500664304849,0.705,0.9700157586852253,landslide segmentation,0
+Artificial Intelligence (cs.AI),1,0.17298384352763832,0.51,0.9682667534355254,nn weights,3
+Artificial Intelligence (cs.AI),1,0.10114198880964033,0.5155,0.9677113273888512,superintelligence,3
+Astrophysics,1,0.1403241266861083,0.7167,0.9980671014168433,massive quiescent galaxies,1
+Astrophysics,1,0.24760163006446956,0.6173,0.9891628630999236,optical stations,0
+Astrophysics,1,0.06974444476259486,0.6431,0.9882460254234943,spiral-arm pitch angles,1
+Astrophysics,1,0.04925387916840204,0.6801,0.9873372254651727,tomographic redshift distributions,0
+Astrophysics,1,0.16941164162305808,0.6128,0.9868877437496951,optical transients,3
+Astrophysics,1,0.059231417142317444,0.6453,0.9868474008894639,radio quasars,2
+Astrophysics,1,0.08800502997969746,0.6183,0.9863240724892706,galaxy spin,1
+Astrophysics,1,0.04224241439025477,0.6633,0.9846488299143629,transition stellar mass,0
+Astrophysics,2,0.05234744085605579,0.6316999999999999,0.9841663659149196,galaxy number density,1
+Astrophysics,1,0.04925387916840204,0.6303,0.982551963138685,tomographic redshift,1
+Astrophysics,1,0.032579161850588095,0.7059,0.9819379315684632,astrophysical optical transients,0
+Astrophysics,1,0.03422238328734953,0.6848,0.9817480580125516,far-wing absorption,0
+Astrophysics,1,0.07036268452628863,0.6069,0.9813210353271803,mean-redshift bias,0
+Astrophysics,1,0.07970793687153697,0.6024,0.9809926664367931,spiral-arm pitch,1
+Astrophysics,1,0.03422238328734953,0.6497,0.9793366751587533,exoplanet atmosphere studies,0
+Astrophysics,1,0.03520201199187898,0.641,0.9792713238967884,sami galaxy survey,0
+Astrophysics,1,0.25666947428337555,0.5766,0.9768456316496463,comparison stars,2
+Astrophysics,1,0.029615708571158722,0.6681,0.975112437034056,superluminal quasars,0
+Astrophysics,1,0.02806482533722166,0.7172,0.9750106019400423,massive star-forming galaxies,1
+Astrophysics,2,0.09574908253812515,0.5781499999999999,0.9748421059347658,exoplanet atmosphere,0
+Astrophysics,1,0.035181342263144316,0.6169,0.974705161497506,photometric redshift estimation,3
+Astrophysics,1,0.028145073810515453,0.7,0.9745583547972447,photometric redshift distributions,0
+Astrophysics,1,0.16523201729262776,0.5716,0.9742281774983594,helium triplet,0
+Astrophysics,1,0.02464140839431529,0.6983,0.9725454737016151,magpi galaxies,0
+Astrophysics,1,0.030639081564944888,0.6225,0.9724791665131458,astrophysical neutrino flux,1
+Astrophysics,1,0.045610826590823335,0.5908,0.9723772088808015,submicrosecond optical transients,0
+Astrophysics,1,0.035920003759266905,0.6026,0.9714465459531395,dark absorption,2
+Astrophysics,1,0.06515832370117619,0.5778,0.9712044270061131,satellite events,0
+Astrophysics,1,0.07818998844141142,0.5674,0.9693757614049461,spatiotemporal pairs,0
+Astrophysics,2,0.03937284222283897,0.5889,0.9692269585040078,spectroscopic redshift distributions,0
+Computation and Language (cs.CL),1,0.17365588849567745,0.5822,0.9835001033088343,entropy spike steps,0
+Computation and Language (cs.CL),1,0.11577059233045163,0.6032,0.9801359536593752,multimodal diffusion,0
+Computation and Language (cs.CL),1,0.13024191637175808,0.5352,0.9647580499626182,entropy spikes,0
+Computation and Language (cs.CL),1,0.08676850587813904,0.5438,0.9641767227196183,locate-then-edit,0
+Computation and Language (cs.CL),1,0.057885296165225815,0.5804,0.9597151917539585,discrete decoding,0
+Computation and Language (cs.CL),1,0.07235662020653227,0.5315,0.952233740193608,diffusion language,2
+Computation and Language (cs.CL),1,0.04341397212391936,0.5965,0.9516581896598668,multimodal diffusion language,0
+Computation and Language (cs.CL),1,0.07235662020653227,0.5071,0.9371508642267268,diffusion language models,2
+Computation and Language (cs.CL),1,0.05206110352688342,0.5299,0.934715954723143,knowledge edits,0
+Computation and Language (cs.CL),1,0.028942648082612907,0.6361,0.9168208312856149,multimodal diffusion models,0
+Computation and Language (cs.CL),1,0.04048858866527879,0.5192,0.9159852328007525,adaptive trigger,1
+Computation and Language (cs.CL),1,0.028942648082612907,0.6334,0.9150768058590883,diffusion large language,1
+Computation and Language (cs.CL),1,0.04341397212391936,0.4951,0.9056545916382526,mean mask entropy,0
+Computation and Language (cs.CL),1,0.06941480470251124,0.4671,0.8985449311521659,non-target knowledge,1
+Computation and Language (cs.CL),1,0.27495515678482263,0.4553,0.8972487366647951,spike steps,0
+Computation and Language (cs.CL),1,0.057885296165225815,0.4723,0.895495693012468,mask entropy,0
+Computation and Language (cs.CL),1,0.13882960940502248,0.449,0.8838083800961415,target knowledge,3
+Computation and Language (cs.CL),1,0.15918456445437099,0.4488,0.8837574636981016,mdlms,1
+Computation and Language (cs.CL),1,0.06941480470251124,0.4553,0.8826144367224006,target residuals,3
+Computation and Language (cs.CL),1,0.03470740235125562,0.4906,0.88219926360584,different knowledge edits,0
+Computation and Language (cs.CL),1,0.028942648082612907,0.5104,0.8794554143466138,entropy spike detection,0
+Computation and Language (cs.CL),1,0.057885296165225815,0.4491,0.8685009638294419,spike detection,0
+Computation and Language (cs.CL),1,0.06941480470251124,0.437,0.8599662264827754,weight shrinkage,0
+Computation and Language (cs.CL),1,0.03470740235125562,0.4617,0.8596463125134743,editing literature,0
+Computation and Language (cs.CL),1,0.11577059233045163,0.4227,0.8569088716713824,latent refinement,0
+Computation and Language (cs.CL),1,0.06941480470251124,0.4246,0.8511387872561564,edit target,0
+Computation and Language (cs.CL),1,0.048553046474158486,0.4349,0.846430996023664,parameter editing,0
+Computation and Language (cs.CL),1,0.028942648082612907,0.4598,0.8362602313338202,continuous token representations,0
+Computation and Language (cs.CL),1,0.057885296165225815,0.3929,0.8166172535075464,discrete denoising,1
+Computation and Language (cs.CL),1,0.04341397212391936,0.3886,0.8034116586112209,uncertainty dynamics,2
+Computer Vision and Pattern Recognition (cs.CV),1,0.129427658386704,0.6172,0.9959878169211702,category-level refinement,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.1422811591774727,0.5979,0.9943420024065185,category discovery,2
+Computer Vision and Pattern Recognition (cs.CV),1,0.08139724540962544,0.6018,0.992203469940505,oks-map,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.223588024791725,0.5807,0.9914776438664413,lidar simulation,3
+Computer Vision and Pattern Recognition (cs.CV),1,0.07549946739224402,0.5844,0.9885574356056556,open-vocabulary tasks,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.05589700619793125,0.5991,0.9869168821922357,lidar simulation framework,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.045148316717502995,0.7217,0.986758952753536,surgical action-center localization,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.07900955425563025,0.5653,0.9847970062083453,surgical action-center,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.049042717897692656,0.574,0.9801722547726638,surgical action triplets,1
+Computer Vision and Pattern Recognition (cs.CV),1,0.05691246367098908,0.5557,0.9792472928419551,attribute evidence learning,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.04314255279556801,0.5866,0.9788520650171136,other open-vocabulary tasks,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.04086893158141055,0.5828,0.974719956363646,semantic reporting,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.045148316717502995,0.5578,0.9741608836121031,scoring comparisons,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.04268434775324181,0.5684,0.9740656642097301,attribute semantics,2
+Computer Vision and Pattern Recognition (cs.CV),1,0.04268434775324181,0.5522,0.9705217605148752,attribute mining,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.03386123753812724,0.5815,0.9689518078394198,point localization,2
+Computer Vision and Pattern Recognition (cs.CV),1,0.02845623183549454,0.634,0.9681505074608523,novel-category discovery,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.04979840571211545,0.5226,0.9651035730568075,spectralgcd,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.02845623183549454,0.5907,0.9643542053514353,localized visual evidence,1
+Computer Vision and Pattern Recognition (cs.CV),1,0.03269514526512844,0.5696,0.9640359785889931,report weights,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.027948503098965623,0.5903,0.9607871081230155,lidar intensity,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.04192275464844843,0.5236,0.959915894404254,gs-lidar,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.032356914596676,0.5463,0.9568561501217254,open-vocabulary understanding,2
+Computer Vision and Pattern Recognition (cs.CV),1,0.027948503098965623,0.566,0.9557785029483143,lidar simulation methods,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.03557028979436817,0.5197,0.9523797174845745,fine-grained attribute,1
+Computer Vision and Pattern Recognition (cs.CV),1,0.027132415136541816,0.5663,0.9515439325965641,occlusion-specific accuracy differences,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.027132415136541816,0.5637,0.9505594772943146,yolo-oracle,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.02845623183549454,0.5292,0.9498690705506401,image-specific attributes,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.03386123753812724,0.5151,0.9488124090205631,reportability cue,0
+Computer Vision and Pattern Recognition (cs.CV),1,0.06987125774741405,0.4867,0.9484119118379825,deformation network,3
+Condensed Matter,1,0.09743774626454584,0.6076,0.9903085869852012,flat band magnetism,0
+Condensed Matter,1,0.05039317059898481,0.6192,0.9845807000719791,skyrmion-defect,0
+Condensed Matter,1,0.04191295394506105,0.6772,0.982056628610612,ion-acoustic peak,0
+Condensed Matter,1,0.04573489077324662,0.6123,0.9811385120322696,molecule structure factor,0
+Condensed Matter,1,0.04563464029965418,0.6158,0.9796680807138499,spin ground states,2
+Condensed Matter,1,0.04191295394506105,0.6257,0.9779469890080282,ion structure,1
+Condensed Matter,1,0.03599512185641772,0.6777,0.9775704068425706,skyrmion-defect interaction,0
+Condensed Matter,1,0.15311645841571486,0.5571,0.9774794125387636,topological flat band,1
+Condensed Matter,1,0.05497783375374594,0.578,0.9770772863369453,isotope exponent,0
+Condensed Matter,1,0.376485782472147,0.5547,0.9766280916723394,periodic spin,3
+Condensed Matter,1,0.05497783375374594,0.5731,0.9754936504736949,electron doping,2
+Condensed Matter,1,0.04191295394506105,0.6019,0.9742398170454167,ion structure factors,0
+Condensed Matter,1,0.04573489077324662,0.5743,0.9718087369412054,all-atom simulations,0
+Condensed Matter,1,0.04563464029965418,0.5851,0.9712823739354847,periodic spin ground,0
+Condensed Matter,1,0.03422598022474063,0.6472,0.9710747643096238,periodic-spin count,0
+Condensed Matter,1,0.03143471545879579,0.7091,0.9699933179841935,warm dense magnesium,0
+Condensed Matter,1,0.03143471545879579,0.6589,0.9679004625687782,dynamic ion structure,0
+Condensed Matter,1,0.028796097485134172,0.7421,0.9678452912232521,ferromagnetic skyrmion,0
+Condensed Matter,1,0.03143471545879579,0.6453,0.9662192668460131,dense magnesium,0
+Condensed Matter,1,0.04573489077324662,0.5555,0.966169920700417,single molecule structure,0
+Condensed Matter,1,0.03143471545879579,0.6367,0.9653763535538176,well-defined ion-acoustic,0
+Condensed Matter,1,0.03665188916916396,0.5752,0.964072479229434,isotope mass,0
+Condensed Matter,1,0.04175903411337678,0.5701,0.9634121336296532,dynamical electronic correlations,0
+Condensed Matter,1,0.03422598022474063,0.5904,0.9627141629871315,periodic spin reconstruction,0
+Condensed Matter,1,0.04573489077324662,0.5429,0.962298427155912,molecule structure,1
+Condensed Matter,1,0.09743774626454584,0.5139,0.9616414875406408,band magnetism,0
+Condensed Matter,1,0.06860233615986992,0.5142,0.9599294292435311,isotropic halo,0
+Condensed Matter,1,0.04175903411337678,0.5515,0.9589426707509324,magnetic anomalies,3
+Condensed Matter,1,0.05039317059898481,0.5242,0.9569343670954156,skyrmion position,0
+Condensed Matter,1,0.027839356075584524,0.5908,0.9534052639879765,anomalous magnetic responses,0
+General Relativity and Quantum Cosmology,1,0.12622047278697873,0.7539,0.9970881299397215,cosmic string spacetimes,0
+General Relativity and Quantum Cosmology,1,0.12057092407415372,0.691,0.9947257034665831,pseudospectrum contours,0
+General Relativity and Quantum Cosmology,1,0.09000656084491142,0.6801,0.9917034799566206,rastall gravity,1
+General Relativity and Quantum Cosmology,1,0.14066607808651269,0.6487,0.9915888163971406,spectrum instability,1
+General Relativity and Quantum Cosmology,1,0.10047577006179477,0.6604,0.9907446798860052,structured spectral distances,0
+General Relativity and Quantum Cosmology,1,0.0771917631686029,0.7128,0.9882944153376101,gauge invariant perturbations,0
+General Relativity and Quantum Cosmology,1,0.106138674356829,0.6185,0.9860933063398725,unitary implementability,1
+General Relativity and Quantum Cosmology,1,0.12622047278697873,0.5921,0.9839592868906885,string spacetimes,2
+General Relativity and Quantum Cosmology,1,0.0771917631686029,0.6483,0.9831960981067268,invariant perturbations,2
+General Relativity and Quantum Cosmology,1,0.06750492063368356,0.6196,0.9786806966905467,diffeomorphism invariant action,0
+General Relativity and Quantum Cosmology,1,0.08472910236140392,0.5903,0.9785452746643132,inner horizon radius,1
+General Relativity and Quantum Cosmology,1,0.19090396311741006,0.5594,0.9785400933118434,unstructured pseudospectrum,0
+General Relativity and Quantum Cosmology,1,0.16403249673328119,0.5567,0.9770074026829547,massless representation,0
+General Relativity and Quantum Cosmology,1,0.06750492063368356,0.6104,0.97696711249906,unimodular gravity,2
+General Relativity and Quantum Cosmology,1,0.04500328042245571,0.7386,0.9737577785784456,rastall gravity action,0
+General Relativity and Quantum Cosmology,1,0.05259186366124115,0.6223,0.9721197702351979,spacetime superposition,0
+General Relativity and Quantum Cosmology,1,0.050237885030897385,0.6311,0.9719901567214755,unstructured spectral distance,0
+General Relativity and Quantum Cosmology,1,0.04824485198037682,0.6334,0.9715384497658499,perturbative gauge,3
+General Relativity and Quantum Cosmology,1,0.08472910236140392,0.5536,0.970193527880159,null inner horizon,0
+General Relativity and Quantum Cosmology,1,0.053121216833929494,0.5902,0.9680206418785774,horizon factors,0
+General Relativity and Quantum Cosmology,1,0.15071365509269216,0.5317,0.9673108649044191,perturbation spaces,2
+General Relativity and Quantum Cosmology,1,0.08499394693428719,0.5419,0.9669376454682678,noise kernels,2
+General Relativity and Quantum Cosmology,1,0.04351824967987273,0.6539,0.9668979357608695,scalarized wormholes,0
+General Relativity and Quantum Cosmology,1,0.08703649935974546,0.539,0.9658778600299346,threshold profile,1
+General Relativity and Quantum Cosmology,1,0.21099911712976901,0.5194,0.9637022591395878,structured pseudospectrum,0
+General Relativity and Quantum Cosmology,1,0.04635215098346377,0.5962,0.9636191672477277,band holonomy invariance,0
+General Relativity and Quantum Cosmology,1,0.10879562419968183,0.5199,0.9607432737357267,threshold states,2
+General Relativity and Quantum Cosmology,1,0.06750492063368356,0.5382,0.9599375773371612,diffeomorphism transformations,2
+General Relativity and Quantum Cosmology,1,0.03859588158430145,0.6509,0.9599226441899404,massless fock representation,0
+General Relativity and Quantum Cosmology,1,0.042496973467143595,0.6171,0.9595570904331611,schwarzschild-time,2
+Graphics (cs.GR),1,0.27503303239248733,0.7253,0.9994155464640562,hexahedral meshing,0
+Graphics (cs.GR),1,0.10646439963580154,0.6745,0.9970763595749224,hexahedral mesh,1
+Graphics (cs.GR),1,0.05323219981790077,0.6978,0.9942971644181766,hexahedral meshes,3
+Graphics (cs.GR),1,0.1685686327566858,0.6074,0.9914676613491529,meshability,0
+Graphics (cs.GR),1,0.04436016651491731,0.6336,0.9890452883977199,meshability term,0
+Graphics (cs.GR),1,0.03548813321193385,0.7095,0.9888135450535741,hexahedral meshability,0
+Graphics (cs.GR),1,0.04436016651491731,0.6198,0.9878794786248628,meshability indicators,0
+Graphics (cs.GR),1,0.05290196909033327,0.5947,0.9849355354953133,grid velocity,1
+Graphics (cs.GR),1,0.03548813321193385,0.6168,0.9827581897210149,operational meshability,0
+Graphics (cs.GR),1,0.026616099908950384,0.6595,0.9794711873992671,hexahedral mesh quality,0
+Graphics (cs.GR),1,0.026616099908950384,0.6396,0.9780532873507414,structured-hexahedral meshing,0
+Graphics (cs.GR),1,0.026616099908950384,0.6185,0.9757758212006751,operational meshability indicator,0
+Graphics (cs.GR),1,0.026616099908950384,0.6004,0.9737740739339363,successful hexahedral meshing,0
+Graphics (cs.GR),1,0.026616099908950384,0.5942,0.9717639045900419,feature gap split,0
+Graphics (cs.GR),1,0.06171896393872215,0.5383,0.9702598350146766,volumetric velocity field,0
+Graphics (cs.GR),1,0.03548813321193385,0.5517,0.9698224552338981,downstream meshing,0
+Graphics (cs.GR),1,0.03548813321193385,0.5515,0.9692263180273305,depth decay,0
+Graphics (cs.GR),1,0.03548813321193385,0.5495,0.9686294619335679,meshing success,0
+Graphics (cs.GR),1,0.026616099908950384,0.5728,0.9668466730750502,topology-aware action,0
+Graphics (cs.GR),1,0.026616099908950384,0.555,0.9639305217136457,topology-aware action space,0
+Graphics (cs.GR),1,0.017744066605966925,0.6192,0.9545274404177044,solid-cutter indicator,0
+Graphics (cs.GR),1,0.017744066605966925,0.6117,0.9534351085004403,meshing speedup,0
+Graphics (cs.GR),1,0.017744066605966925,0.6085,0.9528879391750747,internal face-boundary loops,0
+Graphics (cs.GR),1,0.026616099908950384,0.5296,0.9523866663037047,explicit candidate descriptor,0
+Graphics (cs.GR),1,0.017744066605966925,0.5986,0.9520659275192545,hexahedral mesh generation,0
+Graphics (cs.GR),1,0.026616099908950384,0.5273,0.9496833851745962,candidate descriptor,0
+Graphics (cs.GR),1,0.026450984545166634,0.537,0.9488793100968522,grid velocity evolution,0
+Graphics (cs.GR),1,0.017744066605966925,0.5776,0.9468245474031136,complete hexahedral mesh,0
+Graphics (cs.GR),1,0.05323219981790077,0.4936,0.9452171777055188,feature gap,1
+Graphics (cs.GR),1,0.017744066605966925,0.5692,0.9448780023039679,face-boundary loops,0
+Hardware Architecture (cs.AR),1,0.0894576595075662,0.5788,0.9910035036503902,fixed-latency stalls,0
+Hardware Architecture (cs.AR),1,0.048028443655123675,0.683,0.9884532109707462,qos-aware drr,0
+Hardware Architecture (cs.AR),1,0.08316055465287195,0.5682,0.9875538290504363,macro-instruction,0
+Hardware Architecture (cs.AR),1,0.060035554568904595,0.569,0.9851243339253997,latency-critical master,0
+Hardware Architecture (cs.AR),1,0.13321739539579122,0.5369,0.9825844025537299,constant-cache,0
+Hardware Architecture (cs.AR),1,0.150959800419018,0.5265,0.98115925257806,raw counters,0
+Hardware Architecture (cs.AR),1,0.05449802538918732,0.5611,0.9806825799400106,modern nvidia gpus,0
+Hardware Architecture (cs.AR),1,0.04238735308047903,0.562,0.9749918551278518,cache-line granularity,1
+Hardware Architecture (cs.AR),1,0.04752031694449825,0.5432,0.9735729142827053,base-die compute tiles,0
+Hardware Architecture (cs.AR),1,0.030276680771770734,0.5823,0.9705125794120957,logical fbps,0
+Hardware Architecture (cs.AR),1,0.03633201692612488,0.5545,0.9702240774536542,physical fbps,0
+Hardware Architecture (cs.AR),1,0.04294123513559865,0.5347,0.9695740010355398,silinx,0
+Hardware Architecture (cs.AR),1,0.05031993347300599,0.5172,0.966728592316461,pm counters,1
+Hardware Architecture (cs.AR),1,0.04238735308047903,0.5247,0.9661289496343617,memory-sensitive workloads,0
+Hardware Architecture (cs.AR),1,0.06055336154354147,0.5001,0.9595548208913849,constant-memory hierarchies,0
+Hardware Architecture (cs.AR),1,0.0894576595075662,0.4926,0.9588955669788023,fixed-latency,3
+Hardware Architecture (cs.AR),1,0.024014221827561837,0.5802,0.9546097622864075,aw queue,0
+Hardware Architecture (cs.AR),1,0.024014221827561837,0.5723,0.9529544963213213,per-slave arbiter,0
+Hardware Architecture (cs.AR),1,0.03354662231533733,0.5126,0.951478124527896,queueing stalls,0
+Hardware Architecture (cs.AR),1,0.03913772603456022,0.5018,0.9514594023659311,warp scheduler,2
+Hardware Architecture (cs.AR),2,0.0750092722519761,0.4814,0.9511957159290398,data-cache,2
+Hardware Architecture (cs.AR),1,0.023760158472249125,0.6292,0.9490397994603407,near-memory platform,0
+Hardware Architecture (cs.AR),1,0.17560474847627025,0.4706,0.9486140071126743,fbps,3
+Hardware Architecture (cs.AR),1,0.13321739539579122,0.4706,0.9477123915092793,eviction-set,0
+Hardware Architecture (cs.AR),1,0.04844268923483318,0.477,0.9443994787759032,cache set,2
+Hardware Architecture (cs.AR),1,0.030276680771770734,0.4964,0.9415106611723583,gpc-to-partition mapping,0
+Hardware Architecture (cs.AR),1,0.024014221827561837,0.5223,0.9404473506342444,bandwidth fairness,0
+Hardware Architecture (cs.AR),1,0.024014221827561837,0.5221,0.9400208379943441,latency-sensitive master,0
+Hardware Architecture (cs.AR),1,0.024014221827561837,0.5209,0.939059710258336,read queue,0
+Hardware Architecture (cs.AR),1,0.036021332741342754,0.4746,0.9352984991624566,priority master,0
+High Energy Physics - Experiment,1,0.0624962370506231,0.722,0.9954891896095817,photon dark matter,0
+High Energy Physics - Experiment,1,0.0624962370506231,0.6158,0.9921016339601849,millimeter-wave receiver,0
+High Energy Physics - Experiment,1,0.2083207901687437,0.5626,0.9920399562977993,conversion photons,2
+High Energy Physics - Experiment,1,0.04615054989851446,0.6535,0.991364354833424,analysis preservation,2
+High Energy Physics - Experiment,1,0.06153406653135262,0.6138,0.9906291060244261,persistent analysis representation,0
+High Energy Physics - Experiment,1,0.07691758316419077,0.5517,0.9880898706331817,persistent analysis,0
+High Energy Physics - Experiment,1,0.03171385184124626,0.6217,0.9819530411049939,reliable analysis management,0
+High Energy Physics - Experiment,1,0.03171385184124626,0.6189,0.9816511603831582,reusable physics analysis,0
+High Energy Physics - Experiment,1,0.03171385184124626,0.595,0.9795326510418639,reusable physics analyses,0
+High Energy Physics - Experiment,1,0.04166415803374873,0.5411,0.9780767811654636,broadband spectrometer,0
+High Energy Physics - Experiment,1,0.09514155552373879,0.5082,0.9739924218489177,analysis development,0
+High Energy Physics - Experiment,1,0.03171385184124626,0.5494,0.9739650504347279,analysis lifecycle,0
+High Energy Physics - Experiment,1,0.03076703326567631,0.5732,0.971130581362105,computational definitions,1
+High Energy Physics - Experiment,1,0.0624962370506231,0.5063,0.96998721544911,signal analyzer,2
+High Energy Physics - Experiment,1,0.03076703326567631,0.5559,0.9688722993255532,snakemake workflows,1
+High Energy Physics - Experiment,1,0.04166415803374873,0.5103,0.967515989077206,sis-mixer,0
+High Energy Physics - Experiment,2,0.029576862917004426,0.55925,0.9664239866891859,source-code version control,0
+High Energy Physics - Experiment,2,0.08608153274636061,0.4928,0.965600118042702,workflow architecture,0
+High Energy Physics - Experiment,1,0.03076703326567631,0.5364,0.9647799921858454,workflow entities,0
+High Energy Physics - Experiment,1,0.03076703326567631,0.5321,0.9634079972174382,task-to-task dependency,0
+High Energy Physics - Experiment,1,0.020832079016874366,0.7116,0.9616765181070306,cryogenic millimeter-wave receiver,0
+High Energy Physics - Experiment,1,0.10768461642986708,0.4812,0.9600659109761897,analysis representation,0
+High Energy Physics - Experiment,1,0.03171385184124626,0.5068,0.959798683800537,physics analysis lifecycle,0
+High Energy Physics - Experiment,1,0.020832079016874366,0.6156,0.9585128520263929,cryogenic millimeter-wave,0
+High Energy Physics - Experiment,1,0.06153406653135262,0.4846,0.9577774822759111,file organization,1
+High Energy Physics - Experiment,2,0.17746117750202653,0.473,0.9568994923099141,analysis component,2
+High Energy Physics - Experiment,1,0.07691758316419077,0.4745,0.9561032823119147,analysis object,2
+High Energy Physics - Experiment,2,0.05915372583400885,0.4809,0.9550624062678394,analysis configurations,2
+High Energy Physics - Experiment,1,0.029513377225793135,0.5234,0.9548580309093803,data quality monitoring,2
+High Energy Physics - Experiment,1,0.04166415803374873,0.4833,0.9537876101086399,receiver noise temperature,0
+High Energy Physics - Lattice,1,0.13618773378440133,0.7042,0.9975151540016302,octet baryon masses,1
+High Energy Physics - Lattice,1,0.12719690697091063,0.6557,0.9895169338962436,lattice gauge field,2
+High Energy Physics - Lattice,1,0.07385626856375455,0.6776,0.9883311169963983,admissible lattice gauge,0
+High Energy Physics - Lattice,1,0.049237512375836366,0.6763,0.9795697728671726,fermion partition function,0
+High Energy Physics - Lattice,1,0.049237512375836366,0.6299,0.971201588877855,fermion representation,3
+High Energy Physics - Lattice,1,0.03142793856563107,0.7222,0.9696742907094696,baryon effective masses,1
+High Energy Physics - Lattice,1,0.028721882219237885,0.6786,0.9643434982649112,chiral fermion partition,0
+High Energy Physics - Lattice,1,0.041031260313196975,0.6274,0.9629689364446297,perturbative anomalies,1
+High Energy Physics - Lattice,1,0.041031260313196975,0.6229,0.9619876349424993,chiral fermion path,0
+High Energy Physics - Lattice,1,0.049237512375836366,0.5868,0.95913697286695,fermion partition,0
+High Energy Physics - Lattice,1,0.03282500825055758,0.6286,0.9581437708064275,continuum gauge fields,0
+High Energy Physics - Lattice,1,0.05237989760938513,0.5805,0.9575151235287668,pseudoscalar meson decay,0
+High Energy Physics - Lattice,1,0.026418729037156013,0.6813,0.9563035417877297,chiral lattice fermions,0
+High Energy Physics - Lattice,1,0.07385626856375455,0.561,0.9523618451107801,eta-invariant,1
+High Energy Physics - Lattice,1,0.06505293475669538,0.5602,0.9492175461425195,cobordism group,2
+High Energy Physics - Lattice,1,0.028721882219237885,0.5993,0.9485301398454732,chirality zero-modes,0
+High Energy Physics - Lattice,1,0.0419039180875081,0.5647,0.9420641390142553,decuplet baryon,3
+High Energy Physics - Lattice,1,0.07795939459507426,0.544,0.9405399695548747,admissible lattice,0
+High Energy Physics - Lattice,1,0.02095195904375405,0.7249,0.9384451171792183,decuplet baryon operators,0
+High Energy Physics - Lattice,1,0.049237512375836366,0.5533,0.9383491038418178,gauge dirichlet problem,0
+High Energy Physics - Lattice,1,0.03282500825055758,0.571,0.9381111788793608,continuum gauge,0
+High Energy Physics - Lattice,1,0.03282500825055758,0.5708,0.9373527258344134,anomaly-free representation,0
+High Energy Physics - Lattice,1,0.026418729037156013,0.5874,0.9355287727220152,chiral lattice,0
+High Energy Physics - Lattice,1,0.049237512375836366,0.5479,0.9351548703086876,gauge dirichlet,0
+High Energy Physics - Lattice,1,0.02095195904375405,0.6669,0.9324877173826221,baryon correlators,1
+High Energy Physics - Lattice,1,0.01641250412527879,0.7026,0.9254407614398091,anomaly-free chiral fermions,0
+High Energy Physics - Lattice,1,0.03692813428187727,0.5472,0.9248554112627912,negative chirality,2
+High Energy Physics - Lattice,1,0.02095195904375405,0.626,0.9246368666919984,baryon propagators,0
+High Energy Physics - Lattice,1,0.024618756187918183,0.5799,0.9219378215212222,chirality fermions,0
+High Energy Physics - Lattice,1,0.044768554495873636,0.5339,0.9217402910807146,neighbouring spins,1
+High Energy Physics - Phenomenology,1,0.11543399766819433,0.6393,0.9937814867201815,dark matter field,3
+High Energy Physics - Phenomenology,1,0.11389000980602833,0.6213,0.99131155337775,chromoelectric correlators,2
+High Energy Physics - Phenomenology,1,0.06981612843215072,0.6755,0.9912565102250301,two-component dark matter,2
+High Energy Physics - Phenomenology,1,0.07440839782086286,0.665,0.9910196960303187,single-top-plus-higgs production,0
+High Energy Physics - Phenomenology,1,0.07440839782086286,0.651,0.9906940787107797,current lhc limits,2
+High Energy Physics - Phenomenology,1,0.04960559854724191,0.703,0.9887321267820669,top-quark production,1
+High Energy Physics - Phenomenology,1,0.05994211042422543,0.6701,0.9884665979961771,optimal operator rotations,0
+High Energy Physics - Phenomenology,1,0.06112695669778523,0.6427,0.9875009029462749,evanescent gauge interactions,0
+High Energy Physics - Phenomenology,1,0.08245285547728166,0.6069,0.9858418475150681,concentric test masses,0
+High Energy Physics - Phenomenology,1,0.06587514553920687,0.5985,0.9811189869246937,strong decay properties,0
+High Energy Physics - Phenomenology,1,0.1116125967312943,0.5792,0.9787880104120027,single-top-plus-higgs,0
+High Energy Physics - Phenomenology,1,0.04960559854724191,0.5972,0.9772224745856651,final-state muons,3
+High Energy Physics - Phenomenology,1,0.032981142190912666,0.6258,0.9717106369202739,dark matter wavelength,0
+High Energy Physics - Phenomenology,1,0.030786500449955737,0.7089,0.9659672204436079,such neutrino telescope,0
+High Energy Physics - Phenomenology,1,0.037695418453396336,0.5815,0.9653033319815455,odderon branching,0
+High Energy Physics - Phenomenology,1,0.030786500449955737,0.6916,0.9650505984663401,energy astrophysical neutrinos,2
+High Energy Physics - Phenomenology,1,0.037695418453396336,0.5684,0.9616773048174535,factorial correlators,0
+High Energy Physics - Phenomenology,1,0.041920547161313465,0.5604,0.9599032459150226,mass spectrum calculation,0
+High Energy Physics - Phenomenology,1,0.037695418453396336,0.5546,0.9561872019835733,pomeron branching,0
+High Energy Physics - Phenomenology,1,0.09590737667876069,0.5304,0.9559848417233493,all-orders master equation,0
+High Energy Physics - Phenomenology,1,0.029943247972366763,0.737,0.9548750319883988,quark potential models,1
+High Energy Physics - Phenomenology,1,0.04960559854724191,0.5418,0.9548249503186096,fermion-boson operators,0
+High Energy Physics - Phenomenology,1,0.030786500449955737,0.5973,0.9546872817753626,energetic neutrino events,0
+High Energy Physics - Phenomenology,1,0.029943247972366763,0.7031,0.9541302027635093,main decay channels,3
+High Energy Physics - Phenomenology,1,0.03490806421607536,0.5563,0.953985300896085,gamma-ray limits,0
+High Energy Physics - Phenomenology,1,0.035931897566840114,0.5521,0.9523793537651617,mass-spectrum analysis,0
+High Energy Physics - Phenomenology,1,0.02821244155282395,0.6936,0.95145470765916,loop renormalisation,1
+High Energy Physics - Phenomenology,1,0.024802799273620956,0.7315,0.949621281842174,top-quark production processes,0
+High Energy Physics - Phenomenology,1,0.030786500449955737,0.5823,0.9488618834764634,successful neutrino detector,0
+High Energy Physics - Phenomenology,1,0.08991316563633815,0.5175,0.9481980454772068,operator rotations,1
+High Energy Physics - Theory,1,0.08145649788316893,0.6882,0.9951277019591397,cosmological efts,0
+High Energy Physics - Theory,1,0.06032776195033748,0.6688,0.9888378616595382,center-vortex fractional instanton,0
+High Energy Physics - Theory,1,0.05430433192211262,0.6572,0.9873153086616269,cosmological correlators,3
+High Energy Physics - Theory,1,0.07756426536471961,0.6177,0.9855796701531154,self-dual gauge field,1
+High Energy Physics - Theory,1,0.07756426536471961,0.6076,0.9822899324936908,self-dual gauge,1
+High Energy Physics - Theory,1,0.04155193871333873,0.6542,0.9820907961986376,tensional brane,0
+High Energy Physics - Theory,1,0.06438469977606516,0.6064,0.9801833284436752,antiholomorphic forms,1
+High Energy Physics - Theory,1,0.22407454438696778,0.5818,0.9786793624508383,doubly-periodic instanton,0
+High Energy Physics - Theory,1,0.030690233040437345,0.7071,0.9779388917659243,two-loop modular invariance,0
+High Energy Physics - Theory,1,0.030690233040437345,0.6929,0.9771629229263618,orbifold compactifications,2
+High Energy Physics - Theory,1,0.16112372346229606,0.5796,0.9768630703385056,generalised discrete torsion,0
+High Energy Physics - Theory,1,0.1982197892653946,0.5723,0.974610341280966,fractional instanton,0
+High Energy Physics - Theory,1,0.03116395403500405,0.6302,0.9731671388723657,brane black hole,0
+High Energy Physics - Theory,1,0.061746379582832404,0.5834,0.9728658238762075,emergent string limit,0
+High Energy Physics - Theory,1,0.038362791300546685,0.6134,0.9719019870548987,orbifold group,3
+High Energy Physics - Theory,1,0.06905302434098402,0.5775,0.9714933260857712,independent modular orbit,0
+High Energy Physics - Theory,1,0.04155193871333873,0.5986,0.9712140149810555,braneworld holography,1
+High Energy Physics - Theory,1,0.038640489492573864,0.5954,0.9675717799205908,brane charges,3
+High Energy Physics - Theory,1,0.038362791300546685,0.5937,0.9665585306672952,twisted vacuum,1
+High Energy Physics - Theory,1,0.02377876276466084,0.6648,0.9655742747103933,wu-chern-simons theory,0
+High Energy Physics - Theory,1,0.030873189791416202,0.6025,0.9647987826453394,string theory description,0
+High Energy Physics - Theory,1,0.02377876276466084,0.6248,0.9615231174755482,abelian tqfts,1
+High Energy Physics - Theory,1,0.038362791300546685,0.5795,0.9613603476504383,one-loop modular invariance,0
+High Energy Physics - Theory,1,0.020806417419078238,0.6298,0.9582905168169114,spin chern-simons theory,0
+High Energy Physics - Theory,1,0.10741581564153072,0.5364,0.9565468757087955,modular orbit,0
+High Energy Physics - Theory,1,0.02377876276466084,0.6053,0.9560654813292803,group gauge fields,1
+High Energy Physics - Theory,1,0.04410455684488029,0.5484,0.9547255686799253,warped decompactification,0
+High Energy Physics - Theory,1,0.02377876276466084,0.5926,0.9531150185316379,minimal abelian tqfts,0
+High Energy Physics - Theory,1,0.051709510243146406,0.5415,0.9524686637506874,monopole-center vortex chain,0
+High Energy Physics - Theory,1,0.04309125853595534,0.546,0.9520135576848442,algebraic gauge,0
+Information Retrieval (cs.IR),1,0.08173495642945025,0.724,0.9925538863487917,time-aware category transition,0
+Information Retrieval (cs.IR),1,0.13973250920622513,0.618,0.9924710535645941,relational paths,1
+Information Retrieval (cs.IR),1,0.08173495642945025,0.6501,0.9905056982649095,category transition graphs,0
+Information Retrieval (cs.IR),1,0.08173495642945025,0.6209,0.9881912067605291,time-aware category,0
+Information Retrieval (cs.IR),1,0.07265329460395578,0.6483,0.9861809250831675,poi prediction,0
+Information Retrieval (cs.IR),1,0.15438825103340603,0.5787,0.9854777243221438,category transition,0
+Information Retrieval (cs.IR),1,0.0998982800804392,0.5938,0.9837598928501308,semantic poi representations,0
+Information Retrieval (cs.IR),1,0.06731915582832215,0.6201,0.9828222336570358,recommendation unlearning,0
+Information Retrieval (cs.IR),1,0.054489970952966836,0.6466,0.9806377007489067,mobility profile,1
+Information Retrieval (cs.IR),1,0.12502382402662246,0.5633,0.9791788099916882,retrieval decisions,2
+Information Retrieval (cs.IR),1,0.19071489833538394,0.5489,0.976737937292421,trajectory memory,1
+Information Retrieval (cs.IR),1,0.08089776848781453,0.5671,0.9755518164832425,reachability map,0
+Information Retrieval (cs.IR),1,0.07265329460395578,0.5761,0.9753574852631451,trajectory memory agent,0
+Information Retrieval (cs.IR),1,0.1371194466389738,0.5447,0.9744353523880169,new feature changes,0
+Information Retrieval (cs.IR),1,0.08173495642945025,0.5623,0.974203961733395,long-term mobility,0
+Information Retrieval (cs.IR),1,0.04540830912747237,0.6614,0.9728268830143041,long-term mobility profile,0
+Information Retrieval (cs.IR),1,0.05148039812860925,0.5981,0.9719117139099359,relational retrieval,1
+Information Retrieval (cs.IR),1,0.10897994190593367,0.5306,0.9655084031718152,dynamic trajectory memory,0
+Information Retrieval (cs.IR),1,0.04540830912747237,0.5954,0.963859256014086,mobility statistics,0
+Information Retrieval (cs.IR),1,0.06731915582832215,0.5415,0.9638232769254642,recommendation utility,0
+Information Retrieval (cs.IR),1,0.03677171294900661,0.6653,0.9627181158231162,reason-in-retrieval-then-generate,0
+Information Retrieval (cs.IR),1,0.0998982800804392,0.527,0.9623251375630131,semantic poi,0
+Information Retrieval (cs.IR),1,0.03677171294900661,0.6076,0.9568938880668035,relational path search,0
+Information Retrieval (cs.IR),1,0.027244985476483418,0.649,0.9524565285175969,poi prediction methods,0
+Information Retrieval (cs.IR),1,0.04540830912747237,0.5444,0.9518867769889006,semantic ids,2
+Information Retrieval (cs.IR),1,0.03737494195453223,0.5694,0.9518401243626611,visual rewards,1
+Information Retrieval (cs.IR),1,0.10771064932531543,0.5086,0.9511560029300354,unlearning requests,2
+Information Retrieval (cs.IR),1,0.04940398572467371,0.5322,0.9502874388053143,production score,0
+Information Retrieval (cs.IR),1,0.07265329460395578,0.5135,0.9480375224394122,multi-granularity time-aware category,0
+Information Retrieval (cs.IR),1,0.21024981817975985,0.4991,0.9470781560537629,small-scale experiment,3
+Information Theory (cs.IT),1,0.26206499372944103,0.7888,0.9990701456730353,self-orthogonal codes,0
+Information Theory (cs.IT),1,0.19577594743664498,0.6605,0.993894745635267,minimum synthesis time,0
+Information Theory (cs.IT),1,0.11119102980347342,0.7617,0.9932253418552577,quantum tanner codes,0
+Information Theory (cs.IT),1,0.12231013278382076,0.6794,0.9925606504009858,quantum tanner,0
+Information Theory (cs.IT),1,0.09529636135616038,0.7042,0.9904371343461112,divisible codes,0
+Information Theory (cs.IT),1,0.10959784586205083,0.6586,0.9889588283303428,shift-invariant permutations,0
+Information Theory (cs.IT),1,0.06283274750246046,0.6868,0.9850240232868066,gaussian mixture representations,0
+Information Theory (cs.IT),1,0.06982134350790116,0.6508,0.9835813477471909,optimal test channel,0
+Information Theory (cs.IT),1,0.4911602448407665,0.5932,0.9831069108092144,array codes,0
+Information Theory (cs.IT),1,0.08396121482443225,0.6157,0.979253797790597,uplink quantization,0
+Information Theory (cs.IT),1,0.11171414961264184,0.5939,0.9775313917781824,excess-distortion probability,0
+Information Theory (cs.IT),1,0.24228528689197693,0.577,0.9771753175754926,marked lattice,0
+Information Theory (cs.IT),1,0.07227416937225771,0.6135,0.9771112046138908,quantum erasure,1
+Information Theory (cs.IT),1,0.058126994878453096,0.6303,0.9764280734047609,downlink quantization,0
+Information Theory (cs.IT),1,0.10575155588523227,0.5929,0.9761466445097337,antenna placement,2
+Information Theory (cs.IT),1,0.04606492880862235,0.8059,0.9754820280885503,synthesis-time bounds,0
+Information Theory (cs.IT),1,0.05824406466272305,0.6256,0.9751138154753838,curvature-sampling,0
+Information Theory (cs.IT),1,0.12085892101169401,0.5714,0.9716089536136882,pinching-antenna position,1
+Information Theory (cs.IT),1,0.19577594743664498,0.5614,0.9708408488505843,minimum synthesis,0
+Information Theory (cs.IT),1,0.059148653223440845,0.5978,0.9703747112205529,generalized functional information,0
+Information Theory (cs.IT),1,0.14294454203424056,0.564,0.9702016648544954,self-orthogonality,1
+Information Theory (cs.IT),1,0.12680440794682102,0.5652,0.9696781855922694,location uncertainty,0
+Information Theory (cs.IT),1,0.06283274750246046,0.5842,0.9678866090693471,mixture representations,1
+Information Theory (cs.IT),1,0.14787163305860213,0.5586,0.9676840991602407,non-singular channel,0
+Information Theory (cs.IT),1,0.0389168604312157,0.6674,0.9658546052866743,quantum erasure channel,0
+Information Theory (cs.IT),1,0.04447641192138937,0.6346,0.9657204457390329,dual-tensor code,0
+Information Theory (cs.IT),1,0.04188849833497364,0.6464,0.9655192838278339,gaussian mixture approximation,0
+Information Theory (cs.IT),1,0.03825557161452267,0.6705,0.9649793925900519,lattice labelings,0
+Information Theory (cs.IT),1,0.06989287759526765,0.568,0.9649732957708163,beamforming performance,3
+Information Theory (cs.IT),1,0.059148653223440845,0.5778,0.9648693066417702,singular channels,0
+Machine Learning (cs.LG),1,0.18214230478211202,0.6679,0.9969383137462732,spike camera,0
+Machine Learning (cs.LG),1,0.08196403715195041,0.6487,0.9921558960569921,color spike reconstruction,0
+Machine Learning (cs.LG),1,0.05720158084488034,0.7308,0.9916975620396434,multimodal graph learning,0
+Machine Learning (cs.LG),1,0.12548340649417405,0.6148,0.9903935302084802,single-temperature strategies,0
+Machine Learning (cs.LG),1,0.13660672858658401,0.6032,0.9886288642732428,spike streams,0
+Machine Learning (cs.LG),1,0.16312842844242625,0.5992,0.9886045529947795,optimal temperature,2
+Machine Learning (cs.LG),1,0.0728569219128448,0.6126,0.9878221514940334,spike frames,0
+Machine Learning (cs.LG),1,0.15413208970937264,0.5944,0.9869870198931618,branch-and-commit,0
+Machine Learning (cs.LG),1,0.06974667121730517,0.6052,0.9862164869952501,reservoir models,3
+Machine Learning (cs.LG),1,0.11333834072812089,0.5945,0.9860157917182959,latent point cloud,0
+Machine Learning (cs.LG),1,0.1548209590647952,0.5811,0.9853473204173284,spike reconstruction,0
+Machine Learning (cs.LG),1,0.10038672519533924,0.5846,0.9843446394739285,efficient temperatures,0
+Machine Learning (cs.LG),1,0.06335564579850689,0.5913,0.9816088048549823,explanation-aware fairness,0
+Machine Learning (cs.LG),1,0.06335564579850689,0.5824,0.9809345988902806,output-level fairness,0
+Machine Learning (cs.LG),1,0.037645021948252214,0.7232,0.980857794441366,temperature allocation scheme,0
+Machine Learning (cs.LG),1,0.037645021948252214,0.6937,0.9802168266556397,multi-temperature sampling,0
+Machine Learning (cs.LG),1,0.037645021948252214,0.6855,0.979703426371567,temperature allocation,0
+Machine Learning (cs.LG),1,0.052310003412978874,0.5799,0.9771719935559952,porosity variogram,0
+Machine Learning (cs.LG),1,0.0844741943980092,0.5528,0.9752673527596287,output fairness,0
+Machine Learning (cs.LG),1,0.06042624076118353,0.5638,0.9751081556944696,concept vocabulary,2
+Machine Learning (cs.LG),1,0.052310003412978874,0.5678,0.9748148011707138,stratigraphic zone,0
+Machine Learning (cs.LG),1,0.0364284609564224,0.6255,0.9732297597628763,gray-scale spike reconstruction,0
+Machine Learning (cs.LG),1,0.0364284609564224,0.6238,0.9730357147753972,spike camera image,0
+Machine Learning (cs.LG),1,0.0364284609564224,0.594,0.9680278689605611,spike representation,1
+Machine Learning (cs.LG),1,0.02860079042244017,0.6718,0.9672485714864222,multimodal graph foundation,0
+Machine Learning (cs.LG),1,0.034873335608652585,0.5799,0.964784048774416,geological models,1
+Machine Learning (cs.LG),1,0.027321345717316804,0.6567,0.9647681226445476,spike-domain representations,0
+Machine Learning (cs.LG),1,0.027321345717316804,0.6489,0.9640150867729796,axial spike attention,0
+Machine Learning (cs.LG),1,0.045319680570887644,0.537,0.9626660594429932,concept annotation,2
+Machine Learning (cs.LG),1,0.03429459042914269,0.5731,0.9625350152592471,graph context,3
+Mathematical Physics,1,0.13363303208014923,0.6288,0.9950387191012342,quantum curve equations,0
+Mathematical Physics,1,0.12472416327480595,0.6301,0.9948633364720516,canonical quantum curve,0
+Mathematical Physics,1,0.32071927699235814,0.597,0.9921456622634772,quantum curve,1
+Mathematical Physics,1,0.08908868805343281,0.6148,0.9887530281535192,quantum curve conjecture,0
+Mathematical Physics,1,0.06153231799628997,0.7115,0.987644779355725,fractional viscoelastic models,0
+Mathematical Physics,1,0.06153231799628997,0.6938,0.9871254639697161,fractional viscoelasticity,0
+Mathematical Physics,1,0.12793508078071114,0.5724,0.9865400648239233,chiral block representation,0
+Mathematical Physics,1,0.1012807385509001,0.5807,0.9851006838443601,complex quadruplets,0
+Mathematical Physics,1,0.07676104846842667,0.601,0.984324540608449,discriminant operator,0
+Mathematical Physics,1,0.08017981924808953,0.5904,0.9839691595640717,non-perturbative partition function,0
+Mathematical Physics,1,0.06153231799628997,0.6177,0.9831253976826353,relaxation modulus,0
+Mathematical Physics,1,0.05930428882833406,0.6228,0.982826860448984,classical poisson algebras,1
+Mathematical Physics,1,0.08017981924808953,0.5609,0.9795092124781384,non-perturbative partition,0
+Mathematical Physics,1,0.3076615899814499,0.5409,0.9791377176955421,complex shear modulus,0
+Mathematical Physics,1,0.10234806462456891,0.549,0.9786063985802985,birth eigenspaces,0
+Mathematical Physics,1,0.08204309066171997,0.5525,0.9784110179089207,viscoelastic models,3
+Mathematical Physics,1,0.044544344026716406,0.6318,0.9783949231228299,vertex state,3
+Mathematical Physics,1,0.051174032312284456,0.6119,0.9782008608373824,split-step quantum walk,1
+Mathematical Physics,1,0.10234806462456891,0.5456,0.9778803826333157,unitary self-adjoint,1
+Mathematical Physics,1,0.04744343106266724,0.6186,0.977426088299247,fourth-order symmetry,1
+Mathematical Physics,1,0.051174032312284456,0.6046,0.9771586590247339,usual discriminant operator,0
+Mathematical Physics,1,0.10674771989100129,0.5425,0.9768004459233641,racah algebras,2
+Mathematical Physics,1,0.07676104846842667,0.55,0.9759426526172958,unitary self-adjoint operator,1
+Mathematical Physics,1,0.07068448758746407,0.5477,0.9739969598240936,low-energy boundary,0
+Mathematical Physics,1,0.041021545330859985,0.6985,0.9738068086863503,laplace-transformable causal distributions,0
+Mathematical Physics,1,0.042549000849467576,0.6149,0.9735372808738488,bosonic information-propagation,0
+Mathematical Physics,1,0.08908868805343281,0.5371,0.9723771407387756,canonical wave function,0
+Mathematical Physics,1,0.041021545330859985,0.6355,0.9721193759369655,laplace-transformable causal,0
+Mathematical Physics,1,0.051174032312284456,0.5587,0.9703287035389137,suzuki spectral mapping,0
+Mathematical Physics,1,0.04181214285037123,0.6077,0.9698547482673541,matching contours,0
+Mathematical Software (cs.MS),1,0.21352249087031502,0.5729,0.9931740614334471,sign models,1
+Mathematical Software (cs.MS),1,0.10490322589023719,0.5619,0.98764624188353,narrower formats,0
+Mathematical Software (cs.MS),1,0.040035467038184065,0.5778,0.9725860745290262,exact free-basis minimization,0
+Mathematical Software (cs.MS),1,0.040035467038184065,0.5681,0.9684772454290671,exact free-basis,0
+Mathematical Software (cs.MS),1,0.10490322589023719,0.5133,0.9660905539297969,narrow formats,0
+Mathematical Software (cs.MS),1,0.040035467038184065,0.5552,0.9659946476360393,free-basis minimization,0
+Mathematical Software (cs.MS),1,0.053380622717578756,0.5304,0.9651084061249088,floor-achieving,0
+Mathematical Software (cs.MS),1,0.040035467038184065,0.5447,0.9626641203151111,floor-achieving legs,0
+Mathematical Software (cs.MS),1,0.06993548392682479,0.4911,0.9509469811206948,significand bits,0
+Mathematical Software (cs.MS),1,0.034967741963412395,0.5407,0.9502180040351527,subnormal numbers,3
+Mathematical Software (cs.MS),1,0.06993548392682479,0.4898,0.9491072237831959,exponent bits,3
+Mathematical Software (cs.MS),1,0.040035467038184065,0.4997,0.9413049779554228,integer sign models,0
+Mathematical Software (cs.MS),1,0.034967741963412395,0.5072,0.9343172297167455,rounding modes,0
+Mathematical Software (cs.MS),1,0.023311827975608265,0.6018,0.9272689435105326,unsigned formats,0
+Mathematical Software (cs.MS),1,0.026690311358789378,0.5153,0.9251133047743217,per-step optimum,0
+Mathematical Software (cs.MS),1,0.040035467038184065,0.4553,0.9180473326564086,flat record,0
+Mathematical Software (cs.MS),1,0.023311827975608265,0.5443,0.9146013230516303,bit scale,2
+Mathematical Software (cs.MS),1,0.023311827975608265,0.5369,0.9123244439908621,arithmetic formats,0
+Mathematical Software (cs.MS),1,0.023311827975608265,0.5316,0.9100348744755051,bit scale factor,1
+Mathematical Software (cs.MS),1,0.026690311358789378,0.4836,0.9059250685735124,diagonal sign gauges,0
+Mathematical Software (cs.MS),1,0.04662365595121653,0.4315,0.8985531211244315,word size,3
+Mathematical Software (cs.MS),1,0.06672577839697345,0.4212,0.8977718529803848,flat-model record,0
+Mathematical Software (cs.MS),1,0.026690311358789378,0.459,0.8964531735606037,free-basis minimization procedure,0
+Mathematical Software (cs.MS),1,0.040035467038184065,0.4387,0.8955670218374094,rank-spectrum,0
+Mathematical Software (cs.MS),1,0.040035467038184065,0.438,0.893647668891343,counting floor,0
+Mathematical Software (cs.MS),1,0.053380622717578756,0.4211,0.8928922136088203,certificate lifting,0
+Mathematical Software (cs.MS),1,0.034967741963412395,0.4418,0.8925242274125043,other formats,2
+Mathematical Software (cs.MS),1,0.023311827975608265,0.4961,0.8912484399532994,wider formats,0
+Mathematical Software (cs.MS),1,0.023311827975608265,0.4782,0.882348633408464,biased exponent,0
+Mathematical Software (cs.MS),1,0.026690311358789378,0.4426,0.8814210586300656,per-step total,0
+Mathematics,1,0.3159032182526012,0.7608,0.9995380860278084,hopf superalgebra,0
+Mathematics,1,0.5067481497861063,0.6998,0.9988174613291653,partial metric spaces,0
+Mathematics,1,0.39225267220334203,0.6824,0.9980430399685402,weak geodesics,3
+Mathematics,1,0.21427377153979318,0.7027,0.9979037078550467,walk-regular graphs,0
+Mathematics,1,0.1946722886516788,0.7075,0.9977970410744786,weak automorphisms,0
+Mathematics,1,0.18621888344136964,0.6904,0.9970953854545417,poisson cohomology,1
+Mathematics,1,0.16854022903761784,0.6992,0.9970950847607954,nine-point crescent configurations,0
+Mathematics,1,0.28094153367409624,0.6628,0.9968594655254082,toroidal fields,2
+Mathematics,1,0.4062042711163066,0.6538,0.9966682204479075,isoradial graphs,1
+Mathematics,1,0.15797800216383867,0.6783,0.9960206072510904,quasi-polynomial valuations,0
+Mathematics,1,0.11335924232849534,0.7204,0.995611676875437,symplectic twist maps,1
+Mathematics,1,0.1975307239203451,0.6528,0.9954922330122188,optimal binary lcps,0
+Mathematics,1,0.1338129011791764,0.676,0.9951674696141276,black mathematician,0
+Mathematics,1,0.4395963221490957,0.634,0.9951278444254986,packing dimension,3
+Mathematics,1,0.11335924232849534,0.6944,0.99494024740315,exact symplectic twist,1
+Mathematics,1,0.11335924232849534,0.6927,0.9948872010058367,symplectic twist,1
+Mathematics,1,0.2134850891500702,0.6393,0.9945881808370525,compact quantum groups,0
+Mathematics,1,0.15654392405985915,0.6482,0.9943481130713316,canonical trace ideals,1
+Mathematics,1,0.15712913870149828,0.6431,0.9940270696560362,distinct distance eigenvalues,0
+Mathematics,1,0.1454253316168543,0.6437,0.9938238950573353,critical beta-splitting tree,0
+Mathematics,1,0.12047437951628871,0.661,0.9937463019055415,hyperbolic gamma function,0
+Mathematics,1,0.09141782195524863,0.6971,0.9932661674954992,cuspidal vector bundles,0
+Mathematics,1,0.08747662009698612,0.7128,0.9931783842729907,bigrassmannian permutation,0
+Mathematics,1,0.12023046965755875,0.6398,0.9922448265609733,lattice quantizers,0
+Mathematics,1,0.09450964188713017,0.6643,0.9922035250358489,fiber dimension theorem,0
+Mathematics,1,0.25337407489305314,0.6124,0.9915103754859017,partial metric,2
+Mathematics,1,0.07388750742751489,0.7083,0.9913737095651042,necklace polynomial,0
+Mathematics,1,0.0782469413263331,0.6755,0.9911139972346671,pfaffian graphs,0
+Mathematics,1,0.19308872227052049,0.6119,0.990842641646103,prime exceptional divisors,3
+Mathematics,1,0.21156472453974304,0.6099,0.9907832362291636,star-triangle transformation,0
+Mathematics,1,0.22758936180557135,0.609,0.9907780634613628,persistence modules,3
+Mathematics,1,0.07404958458645117,0.6838,0.9906473842172246,exceptional matrix-valued polynomials,0
+Mathematics,1,0.08779143285348671,0.6442,0.990242865920415,solomon-stiffler codes,1
+Mathematics,1,0.07520334026111895,0.6619,0.9898433488984701,separable banach-space ideals,0
+Mathematics,1,0.07116204778325426,0.6832,0.9898302197993495,complexity values,2
+Mathematics,1,0.28094153367409624,0.5997,0.9893987381588155,solenoidal fields,2
+Mathematics,1,0.0921360272338375,0.6279,0.9890477460391384,smetric spaces,0
+Mathematics,1,0.13142659583595132,0.6106,0.9890474153868172,hyperbolic gamma,0
+Mathematics,1,0.12837159339398804,0.6114,0.9890239192030104,finite reflection group,1
+Mathematics,1,0.08434606858388155,0.635,0.9889831390043917,subvariety lattice,0
+Mathematics,1,0.11542093595689053,0.6148,0.9889802181911314,limit variety,0
+Mathematics,1,0.248797480960293,0.5979,0.9887664570985125,crescent configurations,0
+Mathematics,1,0.07152976317568244,0.6496,0.9883410664480119,global divergence-free gauge,0
+Mathematics,1,0.1454253316168543,0.6034,0.9883307607997016,beta-splitting tree,0
+Mathematics,1,0.09528983520661667,0.617,0.9879604228192306,dual arc length,0
+Mathematics,1,0.06703078902733055,0.6929,0.9879043864791884,intermediary orbit,0
+Mathematics,1,0.1168702128190772,0.6061,0.9876609471966706,simplicial equivalence,0
+Mathematics,1,0.07025993746263376,0.6456,0.9874688156766802,time-periodic flow,0
+Mathematics,1,0.08513289991198289,0.6143,0.9863104545150033,lower sieve,0
+Mathematics,1,0.2853221567738318,0.5859,0.9861175777138368,binary lcps,0
+Mathematics,1,0.27588780184434086,0.5849,0.9857739029104412,permutation pattern,3
+Mathematics,1,0.07865082763264061,0.6116,0.9854399610942032,slack-variable reformulation eq,0
+Mathematics,1,0.11178134475190442,0.5966,0.9853653505040584,symbolic pfaffian method,0
+Mathematics,1,0.07152976317568244,0.6196,0.9852787772719288,vortexless configurations,0
+Mathematics,1,0.07335519622513602,0.6167,0.9852010959002827,compact convex polytope,0
+Mathematics,1,0.08747662009698612,0.6055,0.9850681279686334,crystal graphs,0
+Mathematics,1,0.5772141561247696,0.5796,0.9849061367284007,quasisections,0
+Mathematics,1,0.14170943506463574,0.5878,0.9847101999928507,large divisors,0
+Mathematics,1,0.13492417419126107,0.5888,0.9846925354786772,subharmonic weights,0
+Mathematics,1,0.1808306919456063,0.5842,0.9846422223735286,nilalgebras,1
+Mathematics,1,0.06479447855779023,0.6426,0.9843718934349773,weak-to-strong convergence theorem,0
+Mathematics,1,0.06605733641756348,0.6339,0.9843298274664912,isometric equatorial parametrizations,0
+Mathematics,1,0.060996040957075066,0.6559,0.9842960704769977,low-complexity strings,0
+Mathematics,1,0.1291723404842432,0.5886,0.984291294717731,bipersistence modules,0
+Mathematics,1,0.08779143285348671,0.5993,0.983984243203878,maximal anticode case,0
+Mathematics,1,0.0911055117640228,0.5971,0.983851984916315,mean porosity,0
+Mathematics,1,0.05237637956716609,0.7721,0.9836942695642203,transmission-regular graphs,0
+Mathematics,1,0.4171961881548569,0.575,0.9836380926730973,ls-monomial,0
+Mathematics,1,0.24487873290141737,0.5771,0.983569103802701,closed quasisection,0
+Mathematics,1,0.11178134475190442,0.5882,0.9834156351802673,symbolic pfaffian number,0
+Mathematics,1,0.07616330083430749,0.6027,0.9833042639401394,star-triangle transform,0
+Mathematics,1,0.13604155370858742,0.582,0.983187393253851,diagonal sums,3
+Mathematics,1,0.07152976317568244,0.6068,0.9831673165827046,divergence-free gauge,2
+Mathematics,1,0.12478992862287104,0.5848,0.9830839446489653,isoclasses,1
+Mathematics,1,0.07676104846842667,0.601,0.9830618026872879,discriminant operator,0
+Mathematics,1,0.054497403018968035,0.6902,0.9828831328357301,flat viscosity solutions,0
+Mathematics,1,0.10952216319662611,0.5858,0.9826068759601725,twisted primitive elements,0
+Mathematics,1,0.07773803069062138,0.597,0.9824512280794382,antidiagonal sums,0
+Mathematics,1,0.06245789128278238,0.6291,0.9823363669768592,location privacy,1
+Mathematics,1,0.05349969495441591,0.68,0.9821662497633502,uav-enabled covert communication,0
+Mathematics,1,0.058737538710959034,0.6351,0.9819831609051636,unitary gauge group,2
+Mathematics,1,0.050188840817050294,0.7074,0.9819620047736954,mutual information estimator,1
+Mathematics,1,0.0700836248523165,0.604,0.9819592697677483,unital positive map,1
+Mathematics,1,0.05830352301796603,0.6369,0.9819406848817794,ramanujan partitions,0
+Mathematics,1,0.15802364134772964,0.5754,0.9818840529352436,chromatic components,1
+Mathematics,1,0.07452061477076469,0.5971,0.9818434505201004,stochastic maximum principle,2
+Mathematics,1,0.054907568594063254,0.6569,0.9816706988389887,weak isoclasses,0
+Mathematics,1,0.10037768163410059,0.5836,0.9814285884772931,conditional density estimation,2
+Mathematics,1,0.06770071185271777,0.6052,0.9812306960325897,cube flip,2
+Mathematics,1,0.05753703834632928,0.6325,0.9810791656323339,power-associative algebra,1
+Mathematics,1,0.05930428882833406,0.6228,0.9809528626178056,classical poisson algebras,1
+Mathematics,1,0.1012807385509001,0.5807,0.9807997603386571,complex quadruplets,0
+Mathematics,1,0.10482354004321166,0.5794,0.9807333394622633,binary cubic forms,0
+Mathematics,1,0.06916378010639786,0.598,0.9806516976385039,sample convex hull,0
+Mathematics,1,0.20109236708199166,0.568,0.9805704130985384,critical inclination,0
+Mathematics,1,0.06479447855779023,0.6107,0.9804545402070439,weak-to-strong convergence,1
+Mathematics,1,0.3011641825112051,0.5648,0.9804352647267458,distance eigenvalues,1
+Mathematics,1,0.04606801361691875,0.7558,0.9802901033564801,weighted smetric space,0
+Mathematics,1,0.12793508078071114,0.5724,0.9801571659423411,chiral block representation,0
+Mathematics,1,0.20449215184486558,0.5663,0.9801437718606669,slack-variable reformulations,0
+Mathematics,1,0.12199147951432582,0.5725,0.9799358289951999,unique invariant mean,0
+Mathematics,1,0.06020091316960458,0.6142,0.9798453760860087,transition-temperature isotherm,0
+Mathematics,1,0.06007167844484271,0.6143,0.9797634471238597,compact state space,1
+Mathematics,1,0.13790228441516691,0.5687,0.9795702980172251,edge-deletion poset,0
+Mathematics,1,0.18967089437997356,0.5645,0.9793650210901518,ridge function,1
+Mathematics,1,0.1975307239203451,0.5641,0.9792486816277458,belov codes,0
+Mathematics,1,0.05564377062776895,0.623,0.9791286710796488,hamiltonian-lagrangian pairs,0
+Mathematics,1,0.05555493653490195,0.6212,0.9788116878645152,latent pairwise processes,0
+Mathematics,1,0.07709952810929205,0.5818,0.9787151187734308,pseudoconvex boundary,2
+Mathematics,1,0.04492437430423357,0.7067,0.9786892745237531,weak automorphism group,0
+Mathematics,1,0.11107437687967675,0.5698,0.9786021758807115,matrix-valued polynomials,1
+Mathematics,1,0.11725438222954988,0.5688,0.978591713203622,anisotropic ellipticity condition,0
+Mathematics,1,0.06214973474601799,0.6043,0.9784410012484243,finite subvariety,0
+Mathematics,1,0.07037231946638388,0.5867,0.9782801143258048,continuous busemannn cocycles,0
+Mathematics,1,0.05792661668115614,0.6087,0.9780948070975133,geometric generic fibre,0
+Mathematics,1,0.04606801361691875,0.6674,0.97806348076468,classical hausdorff distance,0
+Mathematics,1,0.16854022903761784,0.5618,0.9780336795177719,nine-point crescent,0
+Mathematics,1,0.08025725192267516,0.5774,0.977944165350028,distance patterns,0
+Mathematics,1,0.09434955197660294,0.5722,0.9779357256703474,monomial ratios,0
+Mathematics,1,0.04724745561985924,0.6525,0.977801397375427,quadrilateral ridges,0
+Multimedia (cs.MM),1,0.17768940635679853,0.6792,0.9978666648442767,humor detection,0
+Multimedia (cs.MM),1,0.21479604048307235,0.6468,0.9932990572454907,external tracking,2
+Multimedia (cs.MM),1,0.24442308054970302,0.6463,0.9932921921116179,spatial anchors,2
+Multimedia (cs.MM),1,0.16294872036646868,0.6039,0.9887128661658974,external tracking method,0
+Multimedia (cs.MM),1,0.05922980211893285,0.7395,0.9879973027646662,multimodal humor detection,0
+Multimedia (cs.MM),1,0.05922980211893285,0.6711,0.9851269728150037,multimodal humor,0
+Multimedia (cs.MM),1,0.044440560099946,0.6691,0.9807801097758052,inside-out tracking,1
+Multimedia (cs.MM),1,0.07403725264866606,0.5914,0.9807612751460091,order-selective spectral regularization,0
+Multimedia (cs.MM),1,0.08034428877279763,0.5722,0.97760133308031,session representations,0
+Multimedia (cs.MM),1,0.07273302132269777,0.5738,0.9765925358297106,reference rater,0
+Multimedia (cs.MM),1,0.07030125267619793,0.5475,0.9673305027384377,mllm auxiliary supervision,0
+Multimedia (cs.MM),1,0.08312345294022601,0.5364,0.9657684315009931,logistic curve,1
+Multimedia (cs.MM),1,0.10412561978275607,0.5339,0.9647760958623153,narrative valence,0
+Multimedia (cs.MM),1,0.02962704006663067,0.6967,0.9631452972214275,outside-in tracking,0
+Multimedia (cs.MM),1,0.02962704006663067,0.6746,0.9614094043931567,marker-based tracking,0
+Multimedia (cs.MM),1,0.03203865224084802,0.5737,0.9576675844771848,gaze dynamics,1
+Multimedia (cs.MM),1,0.04442235158919963,0.5469,0.9566414836449951,subset predictions,0
+Multimedia (cs.MM),1,0.02962704006663067,0.6354,0.9560354069287466,cloud registration method,2
+Multimedia (cs.MM),1,0.03203865224084802,0.5672,0.9555714663330953,smile detection,0
+Multimedia (cs.MM),1,0.048057978361272034,0.5362,0.9551362907281737,holocaust,1
+Multimedia (cs.MM),1,0.048057978361272034,0.532,0.9523816980083696,smile rate,0
+Multimedia (cs.MM),1,0.09038732486939732,0.4962,0.9464007468229019,auxiliary classifier,3
+Multimedia (cs.MM),1,0.07273302132269777,0.4991,0.9460843121515992,subjective scores,0
+Multimedia (cs.MM),1,0.029614901059466424,0.595,0.944261091673613,modality-subset prediction,0
+Multimedia (cs.MM),1,0.040172144386398816,0.5298,0.9435184819943697,participant language,0
+Multimedia (cs.MM),1,0.022220280049973,0.6611,0.9398230446024565,marker-based tracking method,0
+Multimedia (cs.MM),1,0.024028989180636017,0.6388,0.9398194571648187,holocaust survivors,0
+Multimedia (cs.MM),1,0.05922980211893285,0.4961,0.9387780143526572,spectral constraint,2
+Multimedia (cs.MM),1,0.022220280049973,0.6485,0.9379049238743117,external tracking camera,0
+Multimedia (cs.MM),1,0.03117129485258475,0.5268,0.9377210558991721,common reference rater,0
+Nonlinear Sciences,1,0.3034264709904279,0.6571,0.9964208277230978,ultraslow diffusion,0
+Nonlinear Sciences,1,0.13898170899396034,0.6439,0.9902767839253513,curvilinear symplectic coordinates,0
+Nonlinear Sciences,1,0.2174207502003179,0.5853,0.9835955358343417,internetwork coupling,0
+Nonlinear Sciences,1,0.06617153266966197,0.6306,0.9824877554683693,random coupling tensor,0
+Nonlinear Sciences,1,0.047265380478329976,0.6956,0.9799947314822846,collective phase sensitivity,0
+Nonlinear Sciences,1,0.047265380478329976,0.689,0.9796128642453809,collective phase coupling,0
+Nonlinear Sciences,1,0.1267098105974694,0.5806,0.9789101858822167,paraxial diffraction,0
+Nonlinear Sciences,1,0.047265380478329976,0.6605,0.9780822976118048,optimal coupling tensors,0
+Nonlinear Sciences,1,0.049128013224095796,0.6229,0.9762669221315838,stochastic switching,1
+Nonlinear Sciences,1,0.049128013224095796,0.6208,0.9751014871869399,saddle-focus oscillators,0
+Nonlinear Sciences,1,0.05671845657399597,0.6121,0.9749287749287748,effective collective phase,0
+Nonlinear Sciences,1,0.07562460876532796,0.5744,0.9729925684248686,phase coupling function,0
+Nonlinear Sciences,1,0.09453076095665995,0.5546,0.9687077616219537,collective limit-cycle,0
+Nonlinear Sciences,1,0.047265380478329976,0.5801,0.9656566249539335,mutual synchronization,1
+Nonlinear Sciences,1,0.03781230438266398,0.6268,0.9638666026652037,three-body coupling functions,0
+Nonlinear Sciences,1,0.03781230438266398,0.6249,0.963489450112212,three-body internetwork coupling,0
+Nonlinear Sciences,1,0.047265380478329976,0.5556,0.9601170384803368,three-body coupling,2
+Nonlinear Sciences,1,0.04607629476271616,0.5572,0.9587275307473982,three-peak ls,0
+Nonlinear Sciences,1,0.03781230438266398,0.5941,0.9577946730566321,optimal coupling vector,0
+Nonlinear Sciences,1,0.04094001102007983,0.5803,0.9575644276079329,periodic switching,3
+Nonlinear Sciences,1,0.047265380478329976,0.539,0.9524956771572061,stable spiral,2
+Nonlinear Sciences,1,0.057316015428111766,0.5203,0.9459252603906693,unstable focus,1
+Nonlinear Sciences,1,0.09453076095665995,0.5113,0.9458365342086272,phase-difference equations,1
+Nonlinear Sciences,1,0.13898170899396034,0.5062,0.9451378288587592,lie-series symplectic transformation,0
+Nonlinear Sciences,1,0.04334663871291827,0.5336,0.9438037845647683,nonmonotonic transport,0
+Nonlinear Sciences,1,0.08669327742583655,0.5102,0.9433955784932471,sparse disorder,0
+Nonlinear Sciences,1,0.03455722107203711,0.5432,0.938821800909713,two-peak lss,0
+Nonlinear Sciences,1,0.03781230438266398,0.5315,0.9378917465018586,phase reduction theory,0
+Nonlinear Sciences,1,0.028359228286997985,0.5739,0.9365925925925926,collective frequency,2
+Nonlinear Sciences,1,0.06911444214407422,0.4982,0.9338940721892377,fourth-order diffraction,0
+Nuclear Experiment,1,0.13717255038693696,0.6783,0.9969310024185466,au isotopes,0
+Nuclear Experiment,1,0.23169011398580977,0.6261,0.9919748628056984,proton fusion,1
+Nuclear Experiment,1,0.07800566231629699,0.6355,0.9831115526141562,proton-nucleus interactions,0
+Nuclear Experiment,1,0.053567701998152153,0.6542,0.9796135420655341,neutron polarizability,0
+Nuclear Experiment,1,0.13354920778277612,0.5911,0.978132729747635,nuclear magnetic dipole,1
+Nuclear Experiment,1,0.09318870126510206,0.5918,0.9750505521074606,charm-quark dead cone,0
+Nuclear Experiment,1,0.053567701998152153,0.6185,0.9748065199032889,proton polarizabilities,0
+Nuclear Experiment,1,0.050367416083871686,0.6558,0.9741966603721657,proton fusion events,1
+Nuclear Experiment,1,0.1068393662262209,0.5848,0.9734810060430952,hyperfine spectra,0
+Nuclear Experiment,1,0.060440899300646014,0.6089,0.9733268320000773,proton fusion cross,1
+Nuclear Experiment,1,0.052003774877531335,0.6269,0.9720816905391974,nucleon-nucleus interactions,2
+Nuclear Experiment,1,0.10713540399630431,0.5477,0.961987877737352,beam energy distribution,0
+Nuclear Experiment,1,0.04152056440452567,0.6099,0.9616309501417993,polarization correlator,0
+Nuclear Experiment,1,0.052003774877531335,0.5887,0.9596870880640629,nuclear scaling,0
+Nuclear Experiment,1,0.07142360266420288,0.5576,0.9583177863653466,incident beam-energy distribution,0
+Nuclear Experiment,1,0.05341968311311045,0.5584,0.9529754698439826,electronic angular momentum,3
+Nuclear Experiment,1,0.028616679859328302,0.6765,0.9518054352866923,cosmic muon flux,0
+Nuclear Experiment,1,0.1068393662262209,0.5208,0.9467508214322616,hyperfine spectrum,1
+Nuclear Experiment,1,0.03571180133210144,0.5857,0.9437153526519814,intrinsic detector resolution,0
+Nuclear Experiment,1,0.05341968311311045,0.5241,0.9367202408854924,electric quadrupole interaction,3
+Nuclear Experiment,1,0.07142360266420288,0.518,0.9365836749578229,liquid deuterium target,0
+Nuclear Experiment,1,0.030220449650323007,0.5798,0.935488144071835,neutron level density,1
+Nuclear Experiment,1,0.08012952466966566,0.5127,0.9346003492912289,nuclear magnetization,1
+Nuclear Experiment,1,0.2136787324524418,0.5014,0.9343209509512386,molecular constants,0
+Nuclear Experiment,1,0.07142360266420288,0.512,0.9312519185201955,incident beam-energy,3
+Nuclear Experiment,1,0.08012952466966566,0.5078,0.9300409432466217,magnetic dipole interaction,3
+Nuclear Experiment,1,0.0892795033302536,0.5022,0.9289602762270484,isoscalar polarizabilities,0
+Nuclear Experiment,1,0.04029393286709735,0.5192,0.9245967092634068,single-neutron emission,2
+Nuclear Experiment,1,0.026709841556555224,0.5996,0.9235391983580261,measured hyperfine transitions,0
+Nuclear Experiment,1,0.030220449650323007,0.5436,0.9231907159892799,neutron level,2
+Nuclear Theory,1,0.24346447100318175,0.7086,0.9987398557625781,pion condensate,2
+Nuclear Theory,1,0.09918922892722219,0.8107,0.9955743913591992,pion condensation phase,0
+Nuclear Theory,1,0.16615326657352436,0.6265,0.9927932151206351,neutron momentum distributions,2
+Nuclear Theory,1,0.08235807036726785,0.6492,0.9907913953879542,nucleonic stars,0
+Nuclear Theory,1,0.2058951759181696,0.604,0.9906137935844939,hyperonic stars,2
+Nuclear Theory,1,0.16615326657352436,0.5934,0.9892172663437162,neutron momentum,2
+Nuclear Theory,1,0.0631204184082323,0.6278,0.9860030402968154,chiral-invariant mass,2
+Nuclear Theory,1,0.10804089109003469,0.5844,0.9858126257503794,symmetry-energy parameters,3
+Nuclear Theory,1,0.09918922892722219,0.5629,0.9777556880764451,condensation phase,1
+Nuclear Theory,1,0.05010082777555899,0.6042,0.9760037438678028,dimensionless tidal parameter,2
+Nuclear Theory,1,0.06680110370074534,0.5537,0.9711195008955924,crustal mass,0
+Nuclear Theory,1,0.04153831664338109,0.6165,0.9705146363012093,two-solar mass neutron,1
+Nuclear Theory,1,0.06176855277545088,0.5552,0.969416365496365,small quark cores,0
+Nuclear Theory,2,0.05039764650909651,0.55165,0.9631610708799649,nuclear orientation,2
+Nuclear Theory,1,0.044919811299358084,0.5661,0.962688682232731,four-particle correlation,0
+Nuclear Theory,1,0.061900638849277274,0.5415,0.9626396146929955,symmetry free energy,0
+Nuclear Theory,1,0.09185151758852483,0.5284,0.9621985040227605,crustal properties,0
+Nuclear Theory,1,0.03602598646160199,0.6136,0.9620352003091098,intrinsic nuclear shape,2
+Nuclear Theory,1,0.09014697565965749,0.5253,0.9599748810153358,strong-pairing regime,0
+Nuclear Theory,1,0.03602598646160199,0.5753,0.955990259671256,nuclear-shape information,0
+Nuclear Theory,1,0.04117903518363392,0.5642,0.955687424245646,large quark cores,1
+Nuclear Theory,1,0.05820353501059358,0.5276,0.9550557167348015,tpa formulas,0
+Nuclear Theory,1,0.10517147160293375,0.5116,0.9536048280704742,irreducible density matrices,0
+Nuclear Theory,1,0.03368985847451856,0.5826,0.9494588003764867,heavy-nucleus collisions,1
+Nuclear Theory,1,0.03340055185037267,0.5806,0.9466943152615525,core phase transition,0
+Nuclear Theory,1,0.03368985847451856,0.5653,0.9448931897730498,nuclear deformation parameters,2
+Nuclear Theory,1,0.041750689812965834,0.5238,0.9433663754480286,neutron fluid,2
+Nuclear Theory,1,0.08983962259871617,0.4945,0.942658649481298,quantum-rotor treatment,0
+Nuclear Theory,1,0.04153831664338109,0.5222,0.9417244308986946,nucleon short range,3
+Nuclear Theory,1,0.07860966977387665,0.4933,0.9405235870924616,symmetric cumulants,3
+Physics,1,0.07550372815473975,0.6727,0.9916140414992933,laser-intensity noise,2
+Physics,1,0.1192531131338627,0.6223,0.9890032258515279,nasal resistance,0
+Physics,1,0.15937282346668746,0.5972,0.9863423139192161,skin detector,2
+Physics,1,0.05285260970831783,0.6224,0.9793816615083583,reference-laser intensity noise,0
+Physics,1,0.04814012223016184,0.635,0.9781599909585978,quantum reservoir,3
+Physics,1,0.04340892453724055,0.7108,0.9778182175880386,axion haloscopes,1
+Physics,1,0.08255984755421264,0.5621,0.9744587571475987,breathing-phase,0
+Physics,1,0.05503989836947509,0.5776,0.973632952658233,inspiratory flow,0
+Physics,1,0.07338653115930013,0.5619,0.9732301277011945,nasal geometries,0
+Physics,1,0.04586658197456258,0.6233,0.9729060168055202,breathing-phase-dependent,0
+Physics,1,0.06421321476438761,0.5706,0.9726853432920486,breathing conditions,0
+Physics,1,0.22324589762009425,0.528,0.965415838851951,tuning rod,3
+Physics,1,0.04586658197456258,0.572,0.9633380020360928,pressure-driven breathing,0
+Physics,1,0.05503989836947509,0.5417,0.9625817214985558,nasal passage,0
+Physics,1,0.04340892453724055,0.5653,0.959945739749153,niobium substrate,0
+Physics,1,0.07550372815473975,0.5252,0.9596269233434064,dove prisms,0
+Physics,1,0.04530223689284385,0.5619,0.958935570671132,shot-noise-limited,1
+Physics,1,0.03669326557965007,0.5744,0.9580267860481765,physiological breathing,0
+Physics,1,0.1510074563094795,0.5106,0.955503995378839,angular-noise,1
+Physics,1,0.09301912400837262,0.517,0.9553889818790482,pure niobium,0
+Physics,1,0.03775186407736988,0.5572,0.9540659064742257,source-laser intensity noise,0
+Physics,1,0.04586658197456258,0.5374,0.952196596605636,nasal valve,0
+Physics,1,0.03211084282866534,0.5882,0.9514768250090326,sub-microsecond transformer inference,0
+Physics,1,0.1192531131338627,0.5004,0.9492088444101933,nasal cavity,1
+Physics,1,0.2718134213570631,0.4943,0.9480880293237226,balanced detection,3
+Physics,1,0.0302014912618959,0.6782,0.9474867368430131,oam-based detector,0
+Physics,1,0.03669326557965007,0.5339,0.9445609775923266,exhalation asymmetry,0
+Physics,1,0.04340892453724055,0.5188,0.9412607379757234,copper cavity,0
+Physics,1,0.02480509973556603,0.6794,0.941198696581046,niobium transitions,0
+Physics,1,0.22477589980065737,0.4831,0.9399078523096897,virtual channels,0
+Programming Languages (cs.PL),1,0.20277774605366813,0.7487,0.9997763864042933,monad liftings,0
+Programming Languages (cs.PL),1,0.18911388082630304,0.6461,0.9960747016494145,separation logic,1
+Programming Languages (cs.PL),1,0.07934781367317448,0.6615,0.9951364011529171,strong monads,0
+Programming Languages (cs.PL),1,0.07972753687567508,0.6375,0.9933431884900146,tensor layout,0
+Programming Languages (cs.PL),1,0.17790163621631597,0.6156,0.9931417108557139,type context,2
+Programming Languages (cs.PL),1,0.06353629864868428,0.6544,0.9924513753476825,reachability reasoning,0
+Programming Languages (cs.PL),1,0.04849033057805107,0.7261,0.9923010208097324,monad morphism,0
+Programming Languages (cs.PL),1,0.10165807783789484,0.6073,0.9909108377433713,refinement type system,0
+Programming Languages (cs.PL),1,0.12471581825589839,0.5905,0.988392529601169,proof repair,1
+Programming Languages (cs.PL),1,0.08895081810815798,0.581,0.9856908602526873,demonic refinement,0
+Programming Languages (cs.PL),1,0.04783652212540505,0.6066,0.9850737131729816,instruction boundary,0
+Programming Languages (cs.PL),1,0.04783652212540505,0.6028,0.984514044269575,retargetable compiler,0
+Programming Languages (cs.PL),1,0.03700612153605122,0.61,0.980909385914018,semantic typing,0
+Programming Languages (cs.PL),1,0.03189101475027003,0.6256,0.9808623616837702,instruction binding,0
+Programming Languages (cs.PL),1,0.04002746074172857,0.5914,0.9808237290157535,layered implementations,0
+Programming Languages (cs.PL),1,0.03967390683658724,0.596,0.9807684150333594,posetal fibrations,0
+Programming Languages (cs.PL),1,0.03335621728477381,0.6168,0.9804430473931798,hand-written layered implementations,0
+Programming Languages (cs.PL),1,0.06353629864868428,0.5672,0.9794585587845344,angelic refinement,0
+Programming Languages (cs.PL),1,0.08770029056324259,0.5551,0.9788588569879025,layout algebras,0
+Programming Languages (cs.PL),1,0.11341113876823096,0.5508,0.9772425599890014,hermite coefficients,2
+Programming Languages (cs.PL),1,0.024943163651179677,0.7288,0.9772158088431974,lm-based proof repair,0
+Programming Languages (cs.PL),1,0.024943163651179677,0.6812,0.9761454510115594,semantic partition invariants,0
+Programming Languages (cs.PL),1,0.04336308247020595,0.568,0.976139051441935,template specialization,1
+Programming Languages (cs.PL),1,0.02541451945947371,0.6287,0.9757677562362295,reachability analyses,0
+Programming Languages (cs.PL),2,0.0546058477890383,0.55445,0.9754028632380684,resource algebras,0
+Programming Languages (cs.PL),1,0.024943163651179677,0.6657,0.9753947410899175,proof repair approaches,0
+Programming Languages (cs.PL),1,0.12783814425122556,0.5445,0.9751889607909818,weakest preconditions,0
+Programming Languages (cs.PL),1,0.03189101475027003,0.579,0.9735562766660657,instruction-visible layout,0
+Programming Languages (cs.PL),1,0.07482949095353904,0.5427,0.9726829171544513,proof annotations,0
+Programming Languages (cs.PL),1,0.023918261062702523,0.6661,0.9718221672063012,hardware coordinate space,0
+Quantum Physics,1,0.10123185081730975,0.6992,0.996604861087602,type ii hamiltonians,0
+Quantum Physics,1,0.26977888286722196,0.6312,0.9963083702279094,zero-mode state,1
+Quantum Physics,1,0.10123185081730975,0.6394,0.9942851513542801,ii hamiltonians,3
+Quantum Physics,1,0.06217039579036406,0.6743,0.9911323428736551,optimal purification,0
+Quantum Physics,1,0.0940701744210012,0.6049,0.9902100629802744,closest integrable model,0
+Quantum Physics,1,0.06665324064219383,0.6343,0.9901091544541857,extended fermi-hubbard,1
+Quantum Physics,1,0.07948028164256339,0.6043,0.9885684614113159,steady-state purity,0
+Quantum Physics,1,0.14663712941282642,0.5429,0.9795285957591665,classical surrogates,3
+Quantum Physics,1,0.05188055439754269,0.5902,0.9760393978377343,detector dynamics,1
+Quantum Physics,1,0.039991944385316294,0.7067,0.9756276094890693,extended fermi-hubbard model,1
+Quantum Physics,1,0.11758771802625151,0.531,0.973134971299186,chaotic values,3
+Quantum Physics,1,0.045417303795750506,0.5779,0.9710764410827083,covariance dynamics,2
+Quantum Physics,1,0.06319080291361376,0.5326,0.9692055917593578,magic state cultivations,1
+Quantum Physics,1,0.04144693052690938,0.5674,0.9677859296348353,purification optimization,0
+Quantum Physics,1,0.039494251821008595,0.6005,0.967240640411543,magic-state factories,0
+Quantum Physics,1,0.055291952549412035,0.5376,0.965365714607138,state teleportation,1
+Quantum Physics,1,0.04144693052690938,0.557,0.9652992199825785,purification problem,0
+Quantum Physics,1,0.03159540145680688,0.6293,0.9648577774362825,magic state teleportation,0
+Quantum Physics,1,0.05332259251375506,0.5345,0.9634192565034824,surrogate trainability,0
+Quantum Physics,1,0.10664518502751012,0.5097,0.9627136067785654,qcnns,3
+Quantum Physics,1,0.045417303795750506,0.5387,0.9614443276995212,vibrational protocols,0
+Quantum Physics,1,0.03159540145680688,0.5545,0.9524275694247607,multi-qubit rotation,0
+Quantum Physics,1,0.03108519789518203,0.5588,0.9516553285908129,finite dimensional purifications,0
+Quantum Physics,1,0.05188055439754269,0.5105,0.951608266602455,time-derivative coupling,0
+Quantum Physics,1,0.039494251821008595,0.5326,0.9515672267396296,process tomography,3
+Quantum Physics,2,0.036832992660967165,0.5193,0.9455522647852679,non-clifford operations,0
+Quantum Physics,1,0.08688735400621891,0.4776,0.9444349375763534,lattice surgery,3
+Quantum Physics,1,0.031128332638525612,0.5316,0.9436515344787224,oscillator fields,0
+Quantum Physics,1,0.0470350872105006,0.4982,0.9423801248386384,chaotic models,1
+Quantum Physics,1,0.03632030801904739,0.515,0.9420556411104002,antifermion scattering,0
+Robotics (cs.RO),1,0.13305177602980206,0.6745,0.9975814272413271,contact force allocation,0
+Robotics (cs.RO),1,0.09560442546452141,0.7417,0.9966879765847647,soft robot design,0
+Robotics (cs.RO),1,0.21859489472885513,0.5903,0.9910718582437534,iconic gestures,0
+Robotics (cs.RO),1,0.13305177602980206,0.5947,0.9910206311881447,force allocation,1
+Robotics (cs.RO),1,0.07816665537030873,0.6137,0.9907876316648729,ekf slam,1
+Robotics (cs.RO),1,0.053113569702511895,0.7036,0.9907130392268901,pneumatic soft robots,0
+Robotics (cs.RO),1,0.09504125857776309,0.5939,0.9888123291478453,beat gestures,0
+Robotics (cs.RO),1,0.1045453844355394,0.5838,0.9876663704959235,gesture generation,1
+Robotics (cs.RO),1,0.05543824001241753,0.6148,0.9869342498288093,planar wrenches,0
+Robotics (cs.RO),1,0.17882478845165756,0.5697,0.9861896094772807,scoop,3
+Robotics (cs.RO),1,0.047520629288881545,0.6493,0.986181949290371,co-speech gestures,1
+Robotics (cs.RO),1,0.05543824001241753,0.5896,0.983110701673576,tugboats,0
+Robotics (cs.RO),1,0.04169126068811191,0.6586,0.9829848935065667,safe generative planners,0
+Robotics (cs.RO),1,0.07295970620419584,0.5742,0.9829085970514453,generative planners,1
+Robotics (cs.RO),1,0.0625869704080956,0.5796,0.9822893207162143,selective admission,0
+Robotics (cs.RO),1,0.08227528433816951,0.5665,0.981943651063198,closed-form models,0
+Robotics (cs.RO),1,0.06332950646408696,0.5757,0.9818578036085164,long-chunk policies,0
+Robotics (cs.RO),1,0.03942883763257717,0.6647,0.9817842928247222,laboratory automation,1
+Robotics (cs.RO),1,0.1047139982485794,0.5551,0.9815512498978848,blind task,0
+Robotics (cs.RO),1,0.06653882065500918,0.5674,0.9806364984047508,heterogeneous mrta problems,0
+Robotics (cs.RO),1,0.05543824001241753,0.5785,0.9804164040807033,planar wrench,0
+Robotics (cs.RO),1,0.04435059200993403,0.5869,0.9786093117670402,wrench generation,0
+Robotics (cs.RO),1,0.033262944007450515,0.684,0.9772041794216527,arbitrary planar wrenches,0
+Robotics (cs.RO),1,0.04092891053840076,0.5919,0.9764941458014571,cube detection,0
+Robotics (cs.RO),1,0.038016503431105235,0.5977,0.9753971242216911,social robot haru,0
+Robotics (cs.RO),1,0.03406186446698239,0.6218,0.9751518527560022,skill-call agent,0
+Robotics (cs.RO),1,0.04169126068811191,0.5812,0.974799948789676,generative planning,1
+Robotics (cs.RO),1,0.031868141821507136,0.6737,0.9747909431245738,soft robot components,0
+Robotics (cs.RO),1,0.042238959440052216,0.5758,0.974466930104086,legged robotics,1
+Robotics (cs.RO),1,0.042238959440052216,0.569,0.9727842522016633,upright physical assistance,0
+Social and Information Networks (cs.SI),1,0.09613256290851105,0.5576,0.9825248479454087,belief function,2
+Social and Information Networks (cs.SI),1,0.02957925012569571,0.6213,0.9797766894368366,moth-flame optimization algorithm,0
+Social and Information Networks (cs.SI),1,0.05176368771996749,0.5535,0.9778948825226491,likelihood information,0
+Social and Information Networks (cs.SI),1,0.03697406265711964,0.5639,0.9775510204081632,group likelihood information,0
+Social and Information Networks (cs.SI),1,0.02957925012569571,0.5843,0.9738382099827884,discrete moth-flame optimization,0
+Social and Information Networks (cs.SI),1,0.03697406265711964,0.5447,0.9693190118152524,moth-flame optimization,0
+Social and Information Networks (cs.SI),1,0.022184437594271782,0.5945,0.9677985419668396,optimal moth,0
+Social and Information Networks (cs.SI),1,0.14050143809705462,0.5079,0.9656992084432717,propagation sources,0
+Social and Information Networks (cs.SI),1,0.022184437594271782,0.5601,0.958970907511941,large-scale social networks,0
+Social and Information Networks (cs.SI),1,0.014789625062847854,0.5947,0.9423590602547715,large-scale twitter,0
+Social and Information Networks (cs.SI),1,0.014789625062847854,0.5764,0.9377473464956014,temporary optimal moth,0
+Social and Information Networks (cs.SI),1,0.014789625062847854,0.5563,0.9312061805028357,twitter networks,0
+Social and Information Networks (cs.SI),1,0.02957925012569571,0.4873,0.930082191780822,moth population,0
+Social and Information Networks (cs.SI),1,0.044368875188543565,0.4741,0.9266537553035475,group likelihood,0
+Social and Information Networks (cs.SI),1,0.022184437594271782,0.4984,0.926166501843028,information propagation sources,0
+Social and Information Networks (cs.SI),1,0.014789625062847854,0.5411,0.9255191944619258,propagation probability,2
+Social and Information Networks (cs.SI),1,0.11831700050278283,0.4686,0.9248594278545668,moth,2
+Social and Information Networks (cs.SI),1,0.02957925012569571,0.4817,0.9246033620059595,real propagation paths,0
+Social and Information Networks (cs.SI),1,0.014789625062847854,0.5386,0.9236067937108619,source localization methods,0
+Social and Information Networks (cs.SI),1,0.044368875188543565,0.4706,0.9231970168364538,observer deployment,0
+Social and Information Networks (cs.SI),1,0.02957925012569571,0.4743,0.9168307856179673,source inference,1
+Social and Information Networks (cs.SI),1,0.05176368771996749,0.4518,0.9156130928825824,one-hop neighbors,3
+Social and Information Networks (cs.SI),1,0.014789625062847854,0.5079,0.9144063648883982,pairwise likelihood information,0
+Social and Information Networks (cs.SI),1,0.014789625062847854,0.505,0.9109673880750508,twitter datasets,1
+Social and Information Networks (cs.SI),1,0.014789625062847854,0.5027,0.9060075381503954,propagation events,0
+Social and Information Networks (cs.SI),1,0.014789625062847854,0.5021,0.9050088581091963,unexposed observers,0
+Social and Information Networks (cs.SI),1,0.1331066255656307,0.4335,0.904801451044364,error distance,1
+Social and Information Networks (cs.SI),1,0.02957925012569571,0.4335,0.8898296604844904,lowest error distance,0
+Social and Information Networks (cs.SI),1,0.03697406265711964,0.4182,0.8774335971442663,real propagation,1
+Social and Information Networks (cs.SI),1,0.02957925012569571,0.4197,0.8748692768026817,discrete moth-flame,0
+Software Engineering (cs.SE),1,0.2673141154437851,0.8466,0.9998054600868944,reproduction tests,0
+Software Engineering (cs.SE),1,0.08139507980579637,0.7916,0.9970746739572393,quantum software gene,0
+Software Engineering (cs.SE),1,0.5661091887251741,0.6422,0.9966824952839394,mini apps,2
+Software Engineering (cs.SE),1,0.16279015961159274,0.6447,0.9962328756488297,quantum software,3
+Software Engineering (cs.SE),1,0.1311768481331782,0.6485,0.9957831501067534,verification projects,2
+Software Engineering (cs.SE),1,0.07964308636657248,0.6586,0.9941643289097479,interprocedural dependencies,0
+Software Engineering (cs.SE),1,0.12649196069985041,0.6223,0.993340521814395,proof quality,0
+Software Engineering (cs.SE),1,0.12561350304501218,0.6145,0.9922633966878179,extrinsic bugs,0
+Software Engineering (cs.SE),1,0.16038846926627104,0.6022,0.9917193510402739,bug reproduction tests,0
+Software Engineering (cs.SE),1,0.0749581989332447,0.6222,0.9910825636972824,proof audits,0
+Software Engineering (cs.SE),1,0.3670130964735491,0.5793,0.9891563823959355,proof obligation,0
+Software Engineering (cs.SE),1,0.0683411245009071,0.6042,0.9886442497487761,openre-bench,0
+Software Engineering (cs.SE),1,0.12649196069985041,0.5812,0.9882193682444336,specification quality,1
+Software Engineering (cs.SE),1,0.04164390429807872,0.6709,0.9880645839283152,patch applicability,0
+Software Engineering (cs.SE),1,0.05147133711494478,0.6167,0.988037942660745,agent context files,0
+Software Engineering (cs.SE),1,0.1477805918176614,0.5782,0.9879339240309531,bug validity,0
+Software Engineering (cs.SE),1,0.09767409576695564,0.5793,0.9870579269518229,software gene,0
+Software Engineering (cs.SE),1,0.03694514795441535,0.7249,0.9868589329502174,issue classification,0
+Software Engineering (cs.SE),1,0.04422728036915423,0.6373,0.9867124477510902,mini-app packages,0
+Software Engineering (cs.SE),1,0.0749581989332447,0.5829,0.9866065464079717,proof dependencies,1
+Software Engineering (cs.SE),1,0.03564188205917135,0.688,0.9856616558486303,bug reproduction testing,0
+Software Engineering (cs.SE),1,0.04883704788347782,0.588,0.984402035705116,qgenome,0
+Software Engineering (cs.SE),1,0.032783006823030716,0.6664,0.984108493336697,requirements engineering tasks,1
+Software Engineering (cs.SE),1,0.0382197951476847,0.6054,0.9819596864378967,data-flow graphs,1
+Software Engineering (cs.SE),1,0.09130636895526416,0.5456,0.9793949659619224,token spend,0
+Software Engineering (cs.SE),1,0.18288524298665995,0.5366,0.9790431299606376,prompt mutation,1
+Software Engineering (cs.SE),1,0.16255865099942754,0.5344,0.9779893748327917,bug origin,0
+Software Engineering (cs.SE),1,0.02955611836353228,0.6466,0.9778971797598823,rationale-inspection template,0
+Software Engineering (cs.SE),1,0.035508032371491624,0.5849,0.9772619437921543,commit counts,1
+Software Engineering (cs.SE),1,0.03747909946662235,0.5777,0.9765615950138599,interprocedural dependency graph,0
